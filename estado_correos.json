@@ -1,0 +1,394 @@
+{
+ "actualizado": "2026-11-30T08:46:32+00:00",
+ "brevo_ping": "2026-11-30T08:46:32+00:00",
+ "centros": {
+  "ALMERÍA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "ALMERÍA. EL EJIDO": {
+   "nivel": 0,
+   "firma": []
+  },
+  "ALMERÍA. HUÉRCAL-OVERA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "CÁDIZ. ALGECIRAS": {
+   "nivel": 0,
+   "firma": []
+  },
+  "CÁDIZ. CHICLANA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "CÁDIZ. JEREZ": {
+   "nivel": 0,
+   "firma": []
+  },
+  "CÓRDOBA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "GRANADA. PELIGROS": {
+   "nivel": 0,
+   "firma": []
+  },
+  "CENTRO PRODUCCIÓN COGOLLOS DE GUADIX": {
+   "nivel": 0,
+   "firma": []
+  },
+  "HUELVA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "JAÉN": {
+   "nivel": 0,
+   "firma": []
+  },
+  "MÁLAGA. CAMPANILLAS": {
+   "nivel": 0,
+   "firma": []
+  },
+  "MÁLAGA. CENTRO": {
+   "nivel": 0,
+   "firma": []
+  },
+  "MÁLAGA. MARBELLA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "SEVILLA. ALCALÁ DE GUADAÍRA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "SEVILLA. BOLLULLOS DE LA MITACIÓN": {
+   "nivel": 0,
+   "firma": []
+  },
+  "HUESCA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "ZARAGOZA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "ZARAGOZA. LA MUELA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "ZARAGOZA. UTEBO": {
+   "nivel": 0,
+   "firma": []
+  },
+  "ASTURIAS. GIJÓN": {
+   "nivel": 0,
+   "firma": []
+  },
+  "CANTABRIA. HOZNAYO": {
+   "nivel": 0,
+   "firma": []
+  },
+  "ALBACETE": {
+   "nivel": 0,
+   "firma": []
+  },
+  "CIUDAD REAL": {
+   "nivel": 0,
+   "firma": []
+  },
+  "CIUDAD REAL. MANZANARES": {
+   "nivel": 0,
+   "firma": []
+  },
+  "CUENCA. TARANCÓN": {
+   "nivel": 0,
+   "firma": []
+  },
+  "GUADALAJARA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "TOLEDO": {
+   "nivel": 0,
+   "firma": []
+  },
+  "TOLEDO. TALAVERA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "TOLEDO. TORRIJOS": {
+   "nivel": 0,
+   "firma": []
+  },
+  "TOLEDO. VILLACAÑAS": {
+   "nivel": 0,
+   "firma": []
+  },
+  "ÁVILA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "BURGOS": {
+   "nivel": 0,
+   "firma": []
+  },
+  "LEÓN. SAN MIGUEL DEL CAMINO": {
+   "nivel": 0,
+   "firma": []
+  },
+  "SALAMANCA. VILLARES DE LA REINA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "VALLADOLID": {
+   "nivel": 0,
+   "firma": []
+  },
+  "BARCELONA. EL PAPIOL": {
+   "nivel": 0,
+   "firma": []
+  },
+  "BARCELONA. HOSPITALET": {
+   "nivel": 0,
+   "firma": []
+  },
+  "BARCELONA. MARTORELLES": {
+   "nivel": 0,
+   "firma": []
+  },
+  "BARCELONA. PALAFOLLS": {
+   "nivel": 0,
+   "firma": []
+  },
+  "BARCELONA. POBLE NOU": {
+   "nivel": 0,
+   "firma": []
+  },
+  "BARCELONA. SANT JOAN DESPÍ": {
+   "nivel": 0,
+   "firma": []
+  },
+  "BARCELONA. TERRASSA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "BARCELONA. VILANOVA I LA GELTRÚ": {
+   "nivel": 0,
+   "firma": []
+  },
+  "GERONA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "LÉRIDA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "TARRAGONA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "TARRAGONA. BELLVEI": {
+   "nivel": 0,
+   "firma": []
+  },
+  "TARRAGONA. ULLDECONA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "ALICANTE": {
+   "nivel": 0,
+   "firma": []
+  },
+  "ALICANTE. ALMORADÍ": {
+   "nivel": 0,
+   "firma": []
+  },
+  "ALICANTE. PEDREGUER": {
+   "nivel": 0,
+   "firma": []
+  },
+  "ALICANTE. VILLAJOYOSA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "ALICANTE. VILLENA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "CASTELLÓN": {
+   "nivel": 0,
+   "firma": []
+  },
+  "VALENCIA. ALZIRA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "CENTRO PRODUCCIÓN CAMPORROBLES": {
+   "nivel": 0,
+   "firma": []
+  },
+  "VALENCIA. CATARROJA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "VALENCIA. EL PUIG": {
+   "nivel": 0,
+   "firma": []
+  },
+  "VALENCIA. PATERNA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "SERVICIOS CENTRALES": {
+   "nivel": 0,
+   "firma": []
+  },
+  "MURCIA. ESPINARDO": {
+   "nivel": 0,
+   "firma": []
+  },
+  "MURCIA. LIBRILLA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "MURCIA. SAN JAVIER": {
+   "nivel": 0,
+   "firma": []
+  },
+  "PALMA. MANACOR": {
+   "nivel": 0,
+   "firma": []
+  },
+  "PALMA. SA POBLA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "PALMA. SON CASTELLÓ": {
+   "nivel": 0,
+   "firma": []
+  },
+  "PALMA. SON OMS": {
+   "nivel": 0,
+   "firma": []
+  },
+  "LAS PALMAS. TELDE": {
+   "nivel": 0,
+   "firma": []
+  },
+  "TENERIFE. ARAFO": {
+   "nivel": 0,
+   "firma": []
+  },
+  "TENERIFE. CHAFIRAS": {
+   "nivel": 0,
+   "firma": []
+  },
+  "TENERIFE. LA VICTORIA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "BADAJOZ. MÉRIDA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "A CORUÑA. BERGONDO": {
+   "nivel": 0,
+   "firma": []
+  },
+  "OURENSE": {
+   "nivel": 0,
+   "firma": []
+  },
+  "PONTEVEDRA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "MADRID. ALCOBENDAS": {
+   "nivel": 0,
+   "firma": []
+  },
+  "MADRID. COLLADO VILLALBA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "MADRID. COSLADA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "MADRID. GETAFE": {
+   "nivel": 0,
+   "firma": []
+  },
+  "NAVARRA. PAMPLONA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "LA RIOJA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "VIZCAYA. ZAMUDIO": {
+   "nivel": 0,
+   "firma": []
+  },
+  "PORTUGAL. CORUCHE": {
+   "nivel": 0,
+   "firma": []
+  },
+  "PORTUGAL. FAMÕES": {
+   "nivel": 0,
+   "firma": []
+  },
+  "PORTUGAL. GOUVEIA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "PORTUGAL. LEIRIA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "PORTUGAL. MAIA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "PORTUGAL. MONTEMOR-O-NOVO": {
+   "nivel": 0,
+   "firma": []
+  },
+  "PORTUGAL. SANTA MARIA DA FEIRA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "PORTUGAL. SEIXAL": {
+   "nivel": 0,
+   "firma": []
+  },
+  "PORTUGAL. ALGARVE": {
+   "nivel": 0,
+   "firma": []
+  },
+  "CENTRO PRODUCCIÓN VIRGEN DEL CAMINO": {
+   "nivel": 0,
+   "firma": []
+  },
+  "CENTRO PRODUCCIÓN RIBAGORZA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "CENTRO PRODUCCIÓN INGENIO": {
+   "nivel": 0,
+   "firma": []
+  },
+  "CENTRO PRODUCCIÓN GOUVEIA": {
+   "nivel": 0,
+   "firma": []
+  },
+  "CENTRO PRODUCCIÓN CORUCHE": {
+   "nivel": 0,
+   "firma": []
+  }
+ }
+}
