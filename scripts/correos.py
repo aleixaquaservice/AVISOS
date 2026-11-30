@@ -20,7 +20,8 @@ Envío (por orden de preferencia):
      (@gmail.com -> smtp.gmail.com); opcional SMTP_HOST, SMTP_PORT, MAIL_FROM
   Sin credenciales funciona en modo simulación: registra qué se enviaría, sin enviar nada.
 
-Prueba: PRUEBA=true envía un único correo de ejemplo a CORREO_PRUEBA (o a MAIL_FROM) y no toca el estado.
+Prueba: PRUEBA=true envía un ejemplo de alerta roja por técnico PRL a CORREO_PRUEBA y no toca el estado.
+        Si CORREO_PRUEBA vale "tecnicos", cada ejemplo se envía a su técnico PRL real.
 """
 import json, os, re, sys, smtplib, unicodedata, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
@@ -301,6 +302,7 @@ def prueba(centros, dest, ahora):
     de cada uno). Ningún responsable recibe nada: arriba de cada correo se indica
     a quién iría en un aviso real."""
     a_quien = (os.environ.get("CORREO_PRUEBA") or os.environ.get("MAIL_FROM") or os.environ.get("SMTP_USER") or "").strip()
+    a_tecnicos = a_quien.lower() == "tecnicos"  # CORREO_PRUEBA=tecnicos -> cada prueba va a su técnico PRL real
     elegidos, vistos = [], set()
     for c in centros:
         d = dest.get(norm(c["nombre"]))
@@ -324,17 +326,26 @@ def prueba(centros, dest, ahora):
             para, cc = d["prl"], []
         else:
             para = d["para"] or d["prl"]; cc = [e for e in d["prl"] if e not in para]
-        nota = ("<div style='background:#EEF3F8;border:1px dashed #22579B;padding:8px 12px;margin-bottom:12px;font-size:13px'>"
-                "<b>CORREO DE PRUEBA - no es un aviso real.</b><br>En un aviso real este correo iría a:<br>"
-                f"<b>Para:</b> {', '.join(para) or '—'}<br><b>CC:</b> {', '.join(cc) or '—'}</div>")
-        via = enviar([a_quien], [], "[PRUEBA] " + asunto,
+        if a_tecnicos:
+            if not para:
+                continue
+            nota = ("<div style='background:#EEF3F8;border:1px dashed #22579B;padding:8px 12px;margin-bottom:12px;font-size:13px'>"
+                    "<b>CORREO DE PRUEBA - no es un aviso real.</b><br>Estamos probando el sistema automático de avisos "
+                    "meteorológicos de Aquasalud. Así recibirás los avisos de alerta roja de tus centros. No hay que hacer nada.</div>")
+            destino = list(para)
+        else:
+            nota = ("<div style='background:#EEF3F8;border:1px dashed #22579B;padding:8px 12px;margin-bottom:12px;font-size:13px'>"
+                    "<b>CORREO DE PRUEBA - no es un aviso real.</b><br>En un aviso real este correo iría a:<br>"
+                    f"<b>Para:</b> {', '.join(para) or '—'}<br><b>CC:</b> {', '.join(cc) or '—'}</div>")
+            destino = [a_quien]
+        via = enviar(destino, [], "[PRUEBA] " + asunto,
                      f"CORREO DE PRUEBA - no es un aviso real\nPara: {', '.join(para)}\nCC: {', '.join(cc)}\n\n" + texto,
                      html.replace("<body>", "<body>" + nota, 1))
         if not via:
             log("Prueba: SIN CREDENCIALES, no se ha enviado")
             return
         enviados += 1
-    log(f"Prueba: {enviados} correo(s) de ejemplo enviados a CORREO_PRUEBA")
+    log(f"Prueba: {enviados} correo(s) de ejemplo enviados {'a cada técnico PRL' if a_tecnicos else 'a CORREO_PRUEBA'}")
 
 
 # ---------------------------------------------------------------- principal
