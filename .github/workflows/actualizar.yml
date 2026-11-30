@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
+    inputs:
+      prueba:
+        description: "Enviar solo un correo de prueba (no avisa a nadie más)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -16,14 +21,31 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Leer avisos de AEMET
+      - name: Leer avisos de AEMET e IPMA
+        if: ${{ github.event.inputs.prueba != 'true' }}
         env:
           AEMET_API_KEY: ${{ secrets.AEMET_API_KEY }}
         run: python scripts/actualizar.py avisos.json
+      - name: Enviar correos de alerta
+        continue-on-error: true
+        env:
+          DESTINATARIOS: ${{ secrets.DESTINATARIOS }}
+          MAIL_FROM: ${{ secrets.MAIL_FROM }}
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          MS_TENANT_ID: ${{ secrets.MS_TENANT_ID }}
+          MS_CLIENT_ID: ${{ secrets.MS_CLIENT_ID }}
+          MS_CLIENT_SECRET: ${{ secrets.MS_CLIENT_SECRET }}
+          CORREO_PRUEBA: ${{ secrets.CORREO_PRUEBA }}
+          PRUEBA: ${{ github.event.inputs.prueba }}
+        run: python scripts/correos.py avisos.json index.html estado_correos.json
       - name: Guardar cambios
+        if: ${{ github.event.inputs.prueba != 'true' }}
         run: |
           git config user.name "avisos-bot"
           git config user.email "avisos-bot@users.noreply.github.com"
           git add avisos.json
+          if [ -f estado_correos.json ]; then git add estado_correos.json; fi
           git diff --cached --quiet || git commit -m "Avisos AEMET $(date -u +%Y-%m-%dT%H:%MZ)"
           git push
