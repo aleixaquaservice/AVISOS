@@ -17,7 +17,8 @@ Datos:
 Envío (por orden de preferencia):
   0. Brevo (API):            BREVO_API_KEY, MAIL_FROM (remitente verificado en Brevo)
   1. Microsoft Graph (OAuth): MS_TENANT_ID, MS_CLIENT_ID, MS_CLIENT_SECRET, MAIL_FROM
-  2. SMTP Outlook:            SMTP_USER, SMTP_PASSWORD (opcional SMTP_HOST, SMTP_PORT, MAIL_FROM)
+  2. SMTP (Gmail u Outlook): SMTP_USER, SMTP_PASSWORD (contraseña de aplicación). El servidor se deduce del correo
+     (@gmail.com -> smtp.gmail.com); opcional SMTP_HOST, SMTP_PORT, MAIL_FROM
   Sin credenciales funciona en modo simulación: registra qué se enviaría, sin enviar nada.
 
 Prueba: PRUEBA=true envía un único correo de ejemplo a CORREO_PRUEBA (o a MAIL_FROM) y no toca el estado.
@@ -155,7 +156,7 @@ def componer(tipo, items, pt, hora_pt=None):
 
 # ---------------------------------------------------------------- envío
 def enviar(para, cc, asunto, texto, html):
-    remitente = os.environ.get("MAIL_FROM") or os.environ.get("SMTP_USER")
+    remitente = (os.environ.get("MAIL_FROM") or os.environ.get("SMTP_USER") or "").strip()
     brevo = os.environ.get("BREVO_API_KEY", "").strip()
     if brevo and remitente:
         body = {"sender": {"name": "Avisos meteorológicos Aquasalud", "email": remitente},
@@ -194,8 +195,10 @@ def enviar(para, cc, asunto, texto, html):
             msg["Cc"] = ", ".join(cc)
         msg.set_content(texto)
         msg.add_alternative(html, subtype="html")
-        with smtplib.SMTP(os.environ.get("SMTP_HOST", "smtp.office365.com"), int(os.environ.get("SMTP_PORT", "587")), timeout=30) as s:
-            s.starttls(); s.login(user, pwd); s.send_message(msg)
+        host = os.environ.get("SMTP_HOST", "").strip() or (
+            "smtp.gmail.com" if user.lower().endswith(("@gmail.com", "@googlemail.com")) else "smtp.office365.com")
+        with smtplib.SMTP(host, int(os.environ.get("SMTP_PORT", "").strip() or "587"), timeout=30) as s:
+            s.starttls(); s.login(user, pwd.replace(" ", "")); s.send_message(msg)
         return "smtp"
     return None  # simulación
 
@@ -227,7 +230,7 @@ def main(avisos_path="avisos.json", index_path="index.html", estado_path="estado
     data = json.load(open(avisos_path, encoding="utf-8"))
 
     if os.environ.get("PRUEBA", "").lower() in ("true", "1", "si", "sí"):
-        a_quien = os.environ.get("CORREO_PRUEBA") or os.environ.get("MAIL_FROM") or os.environ.get("SMTP_USER")
+        a_quien = (os.environ.get("CORREO_PRUEBA") or os.environ.get("MAIL_FROM") or os.environ.get("SMTP_USER") or "").strip()
         c = next(x for x in centros if x.get("pais", "ES") == "ES")
         falso = [{"fenomeno": "Lluvias", "nivel": "naranja", "rank": 2,
                   "inicio": (ahora + timedelta(hours=2)).isoformat(), "fin": (ahora + timedelta(hours=8)).isoformat()}]
