@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T17:19:49+01:00",
+ "actualizado": "2026-12-01T20:05:18+01:00",
  "origen": "rss",
  "fuentes": {
   "Andalucía": "2026-11-30T22:50:01+00:00",
@@ -8,18 +8,18 @@
   "Illes Balears": "2026-11-30T22:50:01+00:00",
   "Canarias": "2026-11-30T22:50:01+00:00",
   "Cantabria": "2026-11-30T22:50:01+00:00",
-  "Castilla y León": "2026-12-01T10:22:26+00:00",
-  "Castilla-La Mancha": "2026-12-01T10:22:26+00:00",
+  "Castilla y León": "2026-12-01T17:54:37+00:00",
+  "Castilla-La Mancha": "2026-12-01T17:37:20+00:00",
   "Cataluña": "2026-11-30T22:50:01+00:00",
-  "Extremadura": "2026-12-01T10:17:33+00:00",
+  "Extremadura": "2026-12-01T17:54:15+00:00",
   "Galicia": "2026-11-30T22:50:01+00:00",
-  "Comunidad de Madrid": "2026-12-01T10:22:26+00:00",
+  "Comunidad de Madrid": "2026-12-01T17:32:19+00:00",
   "Región de Murcia": "2026-11-30T22:50:01+00:00",
   "Navarra": "2026-11-30T22:50:01+00:00",
   "País Vasco": "2026-11-30T22:50:01+00:00",
   "La Rioja": "2026-11-30T22:50:01+00:00",
   "Comunitat Valenciana": "2026-12-01T07:42:47+00:00",
-  "Portugal": "2026-12-01T16:19:49+00:00"
+  "Portugal": "2026-12-01T19:05:18+00:00"
  },
  "zonas": {},
  "avisos": [
@@ -35,6 +35,51 @@
   {
    "region": "Castilla y León",
    "zona": "Bierzo de León",
+   "codigo": "",
+   "fenomeno": "Nieblas",
+   "nivel": "amarillo",
+   "inicio": "2026-12-01T22:00:00+01:00",
+   "fin": "2026-12-02T11:59:00+01:00"
+  },
+  {
+   "region": "Castilla-La Mancha",
+   "zona": "Hellín y Almansa",
+   "codigo": "",
+   "fenomeno": "Nieblas",
+   "nivel": "amarillo",
+   "inicio": "2026-12-01T22:00:00+01:00",
+   "fin": "2026-12-02T11:59:00+01:00"
+  },
+  {
+   "region": "Castilla-La Mancha",
+   "zona": "La Mancha albaceteña",
+   "codigo": "",
+   "fenomeno": "Nieblas",
+   "nivel": "amarillo",
+   "inicio": "2026-12-01T22:00:00+01:00",
+   "fin": "2026-12-02T11:59:00+01:00"
+  },
+  {
+   "region": "Castilla-La Mancha",
+   "zona": "La Mancha conquense",
+   "codigo": "",
+   "fenomeno": "Nieblas",
+   "nivel": "amarillo",
+   "inicio": "2026-12-01T22:00:00+01:00",
+   "fin": "2026-12-02T11:59:00+01:00"
+  },
+  {
+   "region": "Castilla-La Mancha",
+   "zona": "La Mancha de Ciudad Real",
+   "codigo": "",
+   "fenomeno": "Nieblas",
+   "nivel": "amarillo",
+   "inicio": "2026-12-01T22:00:00+01:00",
+   "fin": "2026-12-02T11:59:00+01:00"
+  },
+  {
+   "region": "Castilla-La Mancha",
+   "zona": "La Mancha toledana",
    "codigo": "",
    "fenomeno": "Nieblas",
    "nivel": "amarillo",
@@ -105,58 +150,13 @@
    "fin": "2026-12-02T11:59:00+01:00"
   },
   {
-   "region": "Castilla-La Mancha",
-   "zona": "Hellín y Almansa",
-   "codigo": "",
-   "fenomeno": "Nieblas",
-   "nivel": "amarillo",
-   "inicio": "2026-12-02T00:00:00+01:00",
-   "fin": "2026-12-02T09:59:00+01:00"
-  },
-  {
-   "region": "Castilla-La Mancha",
-   "zona": "La Mancha albaceteña",
-   "codigo": "",
-   "fenomeno": "Nieblas",
-   "nivel": "amarillo",
-   "inicio": "2026-12-02T00:00:00+01:00",
-   "fin": "2026-12-02T09:59:00+01:00"
-  },
-  {
-   "region": "Castilla-La Mancha",
-   "zona": "La Mancha conquense",
-   "codigo": "",
-   "fenomeno": "Nieblas",
-   "nivel": "amarillo",
-   "inicio": "2026-12-02T00:00:00+01:00",
-   "fin": "2026-12-02T09:59:00+01:00"
-  },
-  {
-   "region": "Castilla-La Mancha",
-   "zona": "La Mancha de Ciudad Real",
-   "codigo": "",
-   "fenomeno": "Nieblas",
-   "nivel": "amarillo",
-   "inicio": "2026-12-02T00:00:00+01:00",
-   "fin": "2026-12-02T09:59:00+01:00"
-  },
-  {
-   "region": "Castilla-La Mancha",
-   "zona": "La Mancha toledana",
-   "codigo": "",
-   "fenomeno": "Nieblas",
-   "nivel": "amarillo",
-   "inicio": "2026-12-02T00:00:00+01:00",
-   "fin": "2026-12-02T09:59:00+01:00"
-  },
-  {
    "region": "Comunidad de Madrid",
    "zona": "Sur, Vegas y Oeste",
    "codigo": "",
    "fenomeno": "Nieblas",
    "nivel": "amarillo",
-   "inicio": "2026-12-02T00:00:00+01:00",
-   "fin": "2026-12-02T09:59:00+01:00"
+   "inicio": "2026-12-01T22:00:00+01:00",
+   "fin": "2026-12-02T11:59:00+01:00"
   },
   {
    "region": "Extremadura",
@@ -164,8 +164,8 @@
    "codigo": "",
    "fenomeno": "Nieblas",
    "nivel": "amarillo",
-   "inicio": "2026-12-02T00:00:00+01:00",
-   "fin": "2026-12-02T09:59:00+01:00"
+   "inicio": "2026-12-01T22:00:00+01:00",
+   "fin": "2026-12-02T11:59:00+01:00"
   },
   {
    "region": "Castilla-La Mancha",
@@ -173,8 +173,8 @@
    "codigo": "",
    "fenomeno": "Nieblas",
    "nivel": "amarillo",
-   "inicio": "2026-12-02T00:00:00+01:00",
-   "fin": "2026-12-02T09:59:00+01:00"
+   "inicio": "2026-12-01T22:00:00+01:00",
+   "fin": "2026-12-02T11:59:00+01:00"
   },
   {
    "region": "Castilla-La Mancha",
@@ -182,8 +182,125 @@
    "codigo": "",
    "fenomeno": "Nieblas",
    "nivel": "amarillo",
-   "inicio": "2026-12-02T00:00:00+01:00",
-   "fin": "2026-12-02T09:59:00+01:00"
+   "inicio": "2026-12-01T22:00:00+01:00",
+   "fin": "2026-12-02T11:59:00+01:00"
+  },
+  {
+   "region": "Castilla y León",
+   "zona": "Bierzo de León",
+   "codigo": "",
+   "fenomeno": "Nieblas",
+   "nivel": "amarillo",
+   "inicio": "2026-12-02T22:00:00+01:00",
+   "fin": "2026-12-02T23:59:00+01:00"
+  },
+  {
+   "region": "Castilla-La Mancha",
+   "zona": "La Mancha de Ciudad Real",
+   "codigo": "",
+   "fenomeno": "Nieblas",
+   "nivel": "amarillo",
+   "inicio": "2026-12-02T22:00:00+01:00",
+   "fin": "2026-12-02T23:59:00+01:00"
+  },
+  {
+   "region": "Castilla-La Mancha",
+   "zona": "La Mancha toledana",
+   "codigo": "",
+   "fenomeno": "Nieblas",
+   "nivel": "amarillo",
+   "inicio": "2026-12-02T22:00:00+01:00",
+   "fin": "2026-12-02T23:59:00+01:00"
+  },
+  {
+   "region": "Castilla y León",
+   "zona": "Meseta de León",
+   "codigo": "",
+   "fenomeno": "Nieblas",
+   "nivel": "amarillo",
+   "inicio": "2026-12-02T22:00:00+01:00",
+   "fin": "2026-12-02T23:59:00+01:00"
+  },
+  {
+   "region": "Castilla y León",
+   "zona": "Meseta de Palencia",
+   "codigo": "",
+   "fenomeno": "Nieblas",
+   "nivel": "amarillo",
+   "inicio": "2026-12-02T22:00:00+01:00",
+   "fin": "2026-12-02T23:59:00+01:00"
+  },
+  {
+   "region": "Castilla y León",
+   "zona": "Meseta de Salamanca",
+   "codigo": "",
+   "fenomeno": "Nieblas",
+   "nivel": "amarillo",
+   "inicio": "2026-12-02T22:00:00+01:00",
+   "fin": "2026-12-02T23:59:00+01:00"
+  },
+  {
+   "region": "Castilla y León",
+   "zona": "Meseta de Segovia",
+   "codigo": "",
+   "fenomeno": "Nieblas",
+   "nivel": "amarillo",
+   "inicio": "2026-12-02T22:00:00+01:00",
+   "fin": "2026-12-02T23:59:00+01:00"
+  },
+  {
+   "region": "Castilla y León",
+   "zona": "Meseta de Valladolid",
+   "codigo": "",
+   "fenomeno": "Nieblas",
+   "nivel": "amarillo",
+   "inicio": "2026-12-02T22:00:00+01:00",
+   "fin": "2026-12-02T23:59:00+01:00"
+  },
+  {
+   "region": "Castilla y León",
+   "zona": "Meseta de Zamora",
+   "codigo": "",
+   "fenomeno": "Nieblas",
+   "nivel": "amarillo",
+   "inicio": "2026-12-02T22:00:00+01:00",
+   "fin": "2026-12-02T23:59:00+01:00"
+  },
+  {
+   "region": "Castilla y León",
+   "zona": "Meseta de Ávila",
+   "codigo": "",
+   "fenomeno": "Nieblas",
+   "nivel": "amarillo",
+   "inicio": "2026-12-02T22:00:00+01:00",
+   "fin": "2026-12-02T23:59:00+01:00"
+  },
+  {
+   "region": "Castilla-La Mancha",
+   "zona": "Valle del Guadiana",
+   "codigo": "",
+   "fenomeno": "Nieblas",
+   "nivel": "amarillo",
+   "inicio": "2026-12-02T22:00:00+01:00",
+   "fin": "2026-12-02T23:59:00+01:00"
+  },
+  {
+   "region": "Castilla-La Mancha",
+   "zona": "Valle del Tajo",
+   "codigo": "",
+   "fenomeno": "Nieblas",
+   "nivel": "amarillo",
+   "inicio": "2026-12-02T22:00:00+01:00",
+   "fin": "2026-12-02T23:59:00+01:00"
+  },
+  {
+   "region": "Castilla y León",
+   "zona": "Bierzo de León",
+   "codigo": "",
+   "fenomeno": "Nieblas",
+   "nivel": "amarillo",
+   "inicio": "2026-12-03T00:00:00+01:00",
+   "fin": "2026-12-03T11:59:00+01:00"
   },
   {
    "region": "Castilla-La Mancha",
@@ -192,7 +309,7 @@
    "fenomeno": "Nieblas",
    "nivel": "amarillo",
    "inicio": "2026-12-03T00:00:00+01:00",
-   "fin": "2026-12-03T09:59:00+01:00"
+   "fin": "2026-12-03T11:59:00+01:00"
   },
   {
    "region": "Castilla-La Mancha",
@@ -201,7 +318,70 @@
    "fenomeno": "Nieblas",
    "nivel": "amarillo",
    "inicio": "2026-12-03T00:00:00+01:00",
-   "fin": "2026-12-03T09:59:00+01:00"
+   "fin": "2026-12-03T11:59:00+01:00"
+  },
+  {
+   "region": "Castilla y León",
+   "zona": "Meseta de León",
+   "codigo": "",
+   "fenomeno": "Nieblas",
+   "nivel": "amarillo",
+   "inicio": "2026-12-03T00:00:00+01:00",
+   "fin": "2026-12-03T11:59:00+01:00"
+  },
+  {
+   "region": "Castilla y León",
+   "zona": "Meseta de Palencia",
+   "codigo": "",
+   "fenomeno": "Nieblas",
+   "nivel": "amarillo",
+   "inicio": "2026-12-03T00:00:00+01:00",
+   "fin": "2026-12-03T11:59:00+01:00"
+  },
+  {
+   "region": "Castilla y León",
+   "zona": "Meseta de Salamanca",
+   "codigo": "",
+   "fenomeno": "Nieblas",
+   "nivel": "amarillo",
+   "inicio": "2026-12-03T00:00:00+01:00",
+   "fin": "2026-12-03T11:59:00+01:00"
+  },
+  {
+   "region": "Castilla y León",
+   "zona": "Meseta de Segovia",
+   "codigo": "",
+   "fenomeno": "Nieblas",
+   "nivel": "amarillo",
+   "inicio": "2026-12-03T00:00:00+01:00",
+   "fin": "2026-12-03T11:59:00+01:00"
+  },
+  {
+   "region": "Castilla y León",
+   "zona": "Meseta de Valladolid",
+   "codigo": "",
+   "fenomeno": "Nieblas",
+   "nivel": "amarillo",
+   "inicio": "2026-12-03T00:00:00+01:00",
+   "fin": "2026-12-03T11:59:00+01:00"
+  },
+  {
+   "region": "Castilla y León",
+   "zona": "Meseta de Zamora",
+   "codigo": "",
+   "fenomeno": "Nieblas",
+   "nivel": "amarillo",
+   "inicio": "2026-12-03T00:00:00+01:00",
+   "fin": "2026-12-03T11:59:00+01:00"
+  },
+  {
+   "region": "Castilla y León",
+   "zona": "Meseta de Ávila",
+   "codigo": "",
+   "fenomeno": "Nieblas",
+   "nivel": "amarillo",
+   "inicio": "2026-12-03T00:00:00+01:00",
+   "fin": "2026-12-03T11:59:00+01:00"
   },
   {
    "region": "Castilla-La Mancha",
@@ -210,7 +390,16 @@
    "fenomeno": "Nieblas",
    "nivel": "amarillo",
    "inicio": "2026-12-03T00:00:00+01:00",
-   "fin": "2026-12-03T09:59:00+01:00"
+   "fin": "2026-12-03T11:59:00+01:00"
+  },
+  {
+   "region": "Castilla-La Mancha",
+   "zona": "Valle del Tajo",
+   "codigo": "",
+   "fenomeno": "Nieblas",
+   "nivel": "amarillo",
+   "inicio": "2026-12-03T00:00:00+01:00",
+   "fin": "2026-12-03T11:59:00+01:00"
   }
  ]
 }
