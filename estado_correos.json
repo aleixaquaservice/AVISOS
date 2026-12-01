@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T07:35:51+00:00",
+ "actualizado": "2026-12-01T10:51:57+00:00",
  "centros": {
   "ALMERÍA": {
    "nivel": 0,
@@ -33,7 +33,7 @@
    "nivel": 0,
    "firma": []
   },
-  "CENTRO PRODUCCIÓN COGOLLOS DE GUADIX": {
+  "GRANADA. CENTRO PRODUCCIÓN COGOLLOS DE GUADIX": {
    "nivel": 0,
    "firma": []
   },
@@ -225,7 +225,7 @@
    "nivel": 0,
    "firma": []
   },
-  "CENTRO PRODUCCIÓN CAMPORROBLES": {
+  "VALENCIA. CENTRO PRODUCCIÓN CAMPORROBLES": {
    "nivel": 0,
    "firma": []
   },
@@ -369,23 +369,23 @@
    "nivel": 0,
    "firma": []
   },
-  "CENTRO PRODUCCIÓN VIRGEN DEL CAMINO": {
+  "LEÓN. CENTRO PRODUCCIÓN VIRGEN DEL CAMINO": {
    "nivel": 0,
    "firma": []
   },
-  "CENTRO PRODUCCIÓN RIBAGORZA": {
+  "HUESCA. CENTRO PRODUCCIÓN RIBAGORZA": {
    "nivel": 0,
    "firma": []
   },
-  "CENTRO PRODUCCIÓN INGENIO": {
+  "LAS PALMAS. CENTRO PRODUCCIÓN INGENIO": {
    "nivel": 0,
    "firma": []
   },
-  "CENTRO PRODUCCIÓN GOUVEIA": {
+  "PORTUGAL. CENTRO PRODUCCIÓN GOUVEIA": {
    "nivel": 0,
    "firma": []
   },
-  "CENTRO PRODUCCIÓN CORUCHE": {
+  "PORTUGAL. CENTRO PRODUCCIÓN CORUCHE": {
    "nivel": 0,
    "firma": []
   }
