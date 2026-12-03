@@ -1,25 +1,25 @@
 {
- "actualizado": "2026-12-03T01:15:41+01:00",
+ "actualizado": "2026-12-03T03:54:33+01:00",
  "origen": "opendata",
  "fuentes": {
-  "Andalucía": "2026-12-03T00:15:41+00:00",
-  "Aragón": "2026-12-03T00:15:41+00:00",
-  "Asturias": "2026-12-03T00:15:41+00:00",
-  "Illes Balears": "2026-12-03T00:15:41+00:00",
-  "Canarias": "2026-12-03T00:15:41+00:00",
-  "Cantabria": "2026-12-03T00:15:41+00:00",
-  "Castilla y León": "2026-12-03T00:15:41+00:00",
-  "Castilla-La Mancha": "2026-12-03T00:15:41+00:00",
-  "Cataluña": "2026-12-03T00:15:41+00:00",
-  "Extremadura": "2026-12-03T00:15:41+00:00",
-  "Galicia": "2026-12-03T00:15:41+00:00",
-  "Comunidad de Madrid": "2026-12-03T00:15:41+00:00",
-  "Región de Murcia": "2026-12-03T00:15:41+00:00",
-  "Navarra": "2026-12-03T00:15:41+00:00",
-  "País Vasco": "2026-12-03T00:15:41+00:00",
-  "La Rioja": "2026-12-03T00:15:41+00:00",
-  "Comunitat Valenciana": "2026-12-03T00:15:41+00:00",
-  "Portugal": "2026-12-03T00:15:41+00:00"
+  "Andalucía": "2026-12-03T02:54:33+00:00",
+  "Aragón": "2026-12-03T02:54:33+00:00",
+  "Asturias": "2026-12-03T02:54:33+00:00",
+  "Illes Balears": "2026-12-03T02:54:33+00:00",
+  "Canarias": "2026-12-03T02:54:33+00:00",
+  "Cantabria": "2026-12-03T02:54:33+00:00",
+  "Castilla y León": "2026-12-03T02:54:33+00:00",
+  "Castilla-La Mancha": "2026-12-03T02:54:33+00:00",
+  "Cataluña": "2026-12-03T02:54:33+00:00",
+  "Extremadura": "2026-12-03T02:54:33+00:00",
+  "Galicia": "2026-12-03T02:54:33+00:00",
+  "Comunidad de Madrid": "2026-12-03T02:54:33+00:00",
+  "Región de Murcia": "2026-12-03T02:54:33+00:00",
+  "Navarra": "2026-12-03T02:54:33+00:00",
+  "País Vasco": "2026-12-03T02:54:33+00:00",
+  "La Rioja": "2026-12-03T02:54:33+00:00",
+  "Comunitat Valenciana": "2026-12-03T02:54:33+00:00",
+  "Portugal": "2026-12-03T02:54:33+00:00"
  },
  "zonas": {
   "722803": {
@@ -8805,15 +8805,6 @@
  },
  "avisos": [
   {
-   "region": "Portugal",
-   "zona": "Guarda",
-   "codigo": "GDA",
-   "fenomeno": "Nieblas",
-   "nivel": "amarillo",
-   "inicio": "2026-12-02T17:18:00+00:00",
-   "fin": "2026-12-04T12:00:00+00:00"
-  },
-  {
    "region": "Castilla y León",
    "zona": "Bierzo de León",
    "codigo": "672402",
@@ -9046,6 +9037,15 @@
    "nivel": "amarillo",
    "inicio": "2026-12-03T00:00:00+01:00",
    "fin": "2026-12-03T11:59:59+01:00"
+  },
+  {
+   "region": "Portugal",
+   "zona": "Guarda",
+   "codigo": "GDA",
+   "fenomeno": "Nieblas",
+   "nivel": "amarillo",
+   "inicio": "2026-12-03T00:21:00+00:00",
+   "fin": "2026-12-04T12:00:00+00:00"
   },
   {
    "region": "Castilla y León",
