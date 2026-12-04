@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-04T22:08:38+00:00",
+ "actualizado": "2026-12-04T23:12:19+00:00",
  "centros": {
   "ALMERÍA": {
    "nivel": 0,
@@ -206,11 +206,11 @@
    "firma": []
   },
   "ALICANTE. PEDREGUER": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "ALICANTE. VILLAJOYOSA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "ALICANTE. VILLENA": {
@@ -222,7 +222,7 @@
    "firma": []
   },
   "VALENCIA. ALZIRA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "VALENCIA. CENTRO PRODUCCIÓN CAMPORROBLES": {
