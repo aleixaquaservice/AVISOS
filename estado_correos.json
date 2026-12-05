@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T10:13:18+00:00",
+ "actualizado": "2026-12-05T11:12:13+00:00",
  "centros": {
   "ALMERÍA": {
    "nivel": 0,
@@ -14,7 +14,7 @@
    "firma": []
   },
   "CÁDIZ. ALGECIRAS": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "CÁDIZ. CHICLANA": {
@@ -46,15 +46,15 @@
    "firma": []
   },
   "MÁLAGA. CAMPANILLAS": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "MÁLAGA. CENTRO": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "MÁLAGA. MARBELLA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "SEVILLA. ALCALÁ DE GUADAÍRA": {
