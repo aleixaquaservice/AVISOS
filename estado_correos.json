@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T22:03:49+00:00",
+ "actualizado": "2026-12-06T23:01:49+00:00",
  "centros": {
   "ALMERÍA": {
    "nivel": 0,
@@ -46,37 +46,16 @@
    "firma": []
   },
   "MÁLAGA. CAMPANILLAS": {
-   "nivel": 2,
-   "firma": [
-    [
-     "Lluvias",
-     "naranja",
-     "2026-12-06T21:00:00+01:00",
-     "2026-12-06T23:59:59+01:00"
-    ]
-   ]
+   "nivel": 1,
+   "firma": []
   },
   "MÁLAGA. CENTRO": {
-   "nivel": 2,
-   "firma": [
-    [
-     "Lluvias",
-     "naranja",
-     "2026-12-06T21:00:00+01:00",
-     "2026-12-06T23:59:59+01:00"
-    ]
-   ]
+   "nivel": 1,
+   "firma": []
   },
   "MÁLAGA. MARBELLA": {
-   "nivel": 2,
-   "firma": [
-    [
-     "Lluvias",
-     "naranja",
-     "2026-12-06T21:00:00+01:00",
-     "2026-12-06T23:59:59+01:00"
-    ]
-   ]
+   "nivel": 1,
+   "firma": []
   },
   "SEVILLA. ALCALÁ DE GUADAÍRA": {
    "nivel": 0,
