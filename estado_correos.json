@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T13:41:48+00:00",
+ "actualizado": "2026-12-07T15:26:58+00:00",
  "centros": {
   "ALMERÍA": {
    "nivel": 0,
@@ -198,11 +198,11 @@
    "firma": []
   },
   "ALICANTE": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "ALICANTE. ALMORADÍ": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "ALICANTE. PEDREGUER": {
