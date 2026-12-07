@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T03:19:07+00:00",
+ "actualizado": "2026-12-07T05:34:15+00:00",
  "centros": {
   "ALMERÍA": {
    "nivel": 0,
@@ -230,19 +230,19 @@
    "firma": []
   },
   "VALENCIA. CATARROJA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "VALENCIA. EL PUIG": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "VALENCIA. PATERNA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "SERVICIOS CENTRALES": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "MURCIA. ESPINARDO": {
