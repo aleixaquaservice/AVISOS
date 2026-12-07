@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T07:56:25+00:00",
+ "actualizado": "2026-12-07T09:43:25+00:00",
  "centros": {
   "ALMERÍA": {
    "nivel": 0,
@@ -46,15 +46,15 @@
    "firma": []
   },
   "MÁLAGA. CAMPANILLAS": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "MÁLAGA. CENTRO": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "MÁLAGA. MARBELLA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "SEVILLA. ALCALÁ DE GUADAÍRA": {
