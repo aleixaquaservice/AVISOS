@@ -1,36 +1,45 @@
 {
- "actualizado": "2026-12-07T18:19:50+01:00",
+ "actualizado": "2026-12-07T20:44:46+01:00",
  "origen": "rss",
  "fuentes": {
-  "Andalucía": "2026-12-06T22:50:01+00:00",
-  "Aragón": "2026-12-06T22:50:01+00:00",
+  "Andalucía": "2026-12-07T17:43:47+00:00",
+  "Aragón": "2026-12-07T17:18:38+00:00",
   "Asturias": "2026-12-06T22:50:01+00:00",
   "Illes Balears": "2026-12-06T22:50:01+00:00",
   "Canarias": "2026-12-07T10:22:14+00:00",
   "Cantabria": "2026-12-06T22:50:01+00:00",
   "Castilla y León": "2026-12-06T22:50:01+00:00",
   "Castilla-La Mancha": "2026-12-07T10:22:14+00:00",
-  "Cataluña": "2026-12-07T10:22:14+00:00",
+  "Cataluña": "2026-12-07T17:18:38+00:00",
   "Extremadura": "2026-12-06T22:50:01+00:00",
-  "Galicia": "2026-12-07T10:22:14+00:00",
+  "Galicia": "2026-12-07T17:53:54+00:00",
   "Comunidad de Madrid": "2026-12-06T22:50:01+00:00",
   "Región de Murcia": "2026-12-06T22:50:01+00:00",
   "Navarra": "2026-12-06T22:50:01+00:00",
   "País Vasco": "2026-12-06T22:50:01+00:00",
   "La Rioja": "2026-12-06T22:50:01+00:00",
   "Comunitat Valenciana": "2026-12-07T10:49:14+00:00",
-  "Portugal": "2026-12-07T17:19:50+00:00"
+  "Portugal": "2026-12-07T19:44:46+00:00"
  },
  "zonas": {},
  "avisos": [
   {
-   "region": "Andalucía",
-   "zona": "Estrecho",
+   "region": "Cataluña",
+   "zona": "Depresión central de Lleida",
    "codigo": "",
-   "fenomeno": "Lluvias",
+   "fenomeno": "Nieblas",
    "nivel": "amarillo",
-   "inicio": "2026-12-06T20:00:00+01:00",
-   "fin": "2026-12-07T20:59:00+01:00"
+   "inicio": "2026-12-07T22:00:00+01:00",
+   "fin": "2026-12-08T11:59:00+01:00"
+  },
+  {
+   "region": "Aragón",
+   "zona": "Sur de Huesca",
+   "codigo": "",
+   "fenomeno": "Nieblas",
+   "nivel": "amarillo",
+   "inicio": "2026-12-07T22:00:00+01:00",
+   "fin": "2026-12-08T11:59:00+01:00"
   },
   {
    "region": "Galicia",
@@ -40,15 +49,6 @@
    "nivel": "amarillo",
    "inicio": "2026-12-08T00:00:00+01:00",
    "fin": "2026-12-08T08:59:00+01:00"
-  },
-  {
-   "region": "Cataluña",
-   "zona": "Depresión central de Lleida",
-   "codigo": "",
-   "fenomeno": "Nieblas",
-   "nivel": "amarillo",
-   "inicio": "2026-12-08T00:00:00+01:00",
-   "fin": "2026-12-08T11:59:00+01:00"
   },
   {
    "region": "Castilla-La Mancha",
@@ -94,6 +94,15 @@
    "nivel": "amarillo",
    "inicio": "2026-12-08T00:00:00+01:00",
    "fin": "2026-12-08T09:59:00+01:00"
+  },
+  {
+   "region": "Galicia",
+   "zona": "Centro de Lugo",
+   "codigo": "",
+   "fenomeno": "Nieblas",
+   "nivel": "amarillo",
+   "inicio": "2026-12-09T00:00:00+01:00",
+   "fin": "2026-12-09T09:59:00+01:00"
   },
   {
    "region": "Cataluña",
