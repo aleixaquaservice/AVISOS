@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T22:25:23+00:00",
+ "actualizado": "2026-12-12T00:17:15+00:00",
  "centros": {
   "ALMERÍA": {
    "nivel": 0,
@@ -194,7 +194,7 @@
    "firma": []
   },
   "TARRAGONA. ULLDECONA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "ALICANTE": {
@@ -374,7 +374,7 @@
    "firma": []
   },
   "HUESCA. CENTRO PRODUCCIÓN RIBAGORZA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "LAS PALMAS. CENTRO PRODUCCIÓN INGENIO": {
