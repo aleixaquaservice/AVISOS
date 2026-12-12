@@ -1,25 +1,25 @@
 {
- "actualizado": "2026-12-12T08:57:09+01:00",
+ "actualizado": "2026-12-12T10:42:32+01:00",
  "origen": "opendata",
  "fuentes": {
-  "Andalucía": "2026-12-12T07:57:09+00:00",
-  "Aragón": "2026-12-12T07:57:09+00:00",
-  "Asturias": "2026-12-12T07:57:09+00:00",
-  "Illes Balears": "2026-12-12T07:57:09+00:00",
-  "Canarias": "2026-12-12T07:57:09+00:00",
-  "Cantabria": "2026-12-12T07:57:09+00:00",
-  "Castilla y León": "2026-12-12T07:57:09+00:00",
-  "Castilla-La Mancha": "2026-12-12T07:57:09+00:00",
-  "Cataluña": "2026-12-12T07:57:09+00:00",
-  "Extremadura": "2026-12-12T07:57:09+00:00",
-  "Galicia": "2026-12-12T07:57:09+00:00",
-  "Comunidad de Madrid": "2026-12-12T07:57:09+00:00",
-  "Región de Murcia": "2026-12-12T07:57:09+00:00",
-  "Navarra": "2026-12-12T07:57:09+00:00",
-  "País Vasco": "2026-12-12T07:57:09+00:00",
-  "La Rioja": "2026-12-12T07:57:09+00:00",
-  "Comunitat Valenciana": "2026-12-12T07:57:09+00:00",
-  "Portugal": "2026-12-12T07:57:09+00:00"
+  "Andalucía": "2026-12-12T09:42:32+00:00",
+  "Aragón": "2026-12-12T09:42:32+00:00",
+  "Asturias": "2026-12-12T09:42:32+00:00",
+  "Illes Balears": "2026-12-12T09:42:32+00:00",
+  "Canarias": "2026-12-12T09:42:32+00:00",
+  "Cantabria": "2026-12-12T09:42:32+00:00",
+  "Castilla y León": "2026-12-12T09:42:32+00:00",
+  "Castilla-La Mancha": "2026-12-12T09:42:32+00:00",
+  "Cataluña": "2026-12-12T09:42:32+00:00",
+  "Extremadura": "2026-12-12T09:42:32+00:00",
+  "Galicia": "2026-12-12T09:42:32+00:00",
+  "Comunidad de Madrid": "2026-12-12T09:42:32+00:00",
+  "Región de Murcia": "2026-12-12T09:42:32+00:00",
+  "Navarra": "2026-12-12T09:42:32+00:00",
+  "País Vasco": "2026-12-12T09:42:32+00:00",
+  "La Rioja": "2026-12-12T09:42:32+00:00",
+  "Comunitat Valenciana": "2026-12-12T09:42:32+00:00",
+  "Portugal": "2026-12-12T09:42:32+00:00"
  },
  "zonas": {
   "691703C": {
@@ -6899,15 +6899,6 @@
    "fin": "2026-12-12T11:59:59+01:00"
   },
   {
-   "region": "Galicia",
-   "zona": "Centro de Lugo",
-   "codigo": "712702",
-   "fenomeno": "Nieblas",
-   "nivel": "amarillo",
-   "inicio": "2026-12-11T22:00:00+01:00",
-   "fin": "2026-12-12T09:59:59+01:00"
-  },
-  {
    "region": "Castilla y León",
    "zona": "Meseta de Burgos",
    "codigo": "670904",
@@ -6980,48 +6971,12 @@
    "fin": "2026-12-12T11:59:59+01:00"
   },
   {
-   "region": "Galicia",
-   "zona": "Sur de Lugo",
-   "codigo": "712704",
-   "fenomeno": "Nieblas",
-   "nivel": "amarillo",
-   "inicio": "2026-12-11T22:00:00+01:00",
-   "fin": "2026-12-12T09:59:59+01:00"
-  },
-  {
-   "region": "Galicia",
-   "zona": "Valdeorras",
-   "codigo": "713205",
-   "fenomeno": "Nieblas",
-   "nivel": "amarillo",
-   "inicio": "2026-12-11T22:00:00+01:00",
-   "fin": "2026-12-12T09:59:59+01:00"
-  },
-  {
-   "region": "Extremadura",
-   "zona": "Tajo y Alagón",
-   "codigo": "701002",
-   "fenomeno": "Nieblas",
-   "nivel": "amarillo",
-   "inicio": "2026-12-12T00:00:00+01:00",
-   "fin": "2026-12-12T09:59:59+01:00"
-  },
-  {
-   "region": "Extremadura",
-   "zona": "Vegas del Guadiana",
-   "codigo": "700601",
-   "fenomeno": "Nieblas",
-   "nivel": "amarillo",
-   "inicio": "2026-12-12T00:00:00+01:00",
-   "fin": "2026-12-12T09:59:59+01:00"
-  },
-  {
    "region": "Portugal",
    "zona": "Guarda",
    "codigo": "GDA",
    "fenomeno": "Nieblas",
    "nivel": "amarillo",
-   "inicio": "2026-12-12T02:03:00+00:00",
+   "inicio": "2026-12-12T07:49:00+00:00",
    "fin": "2026-12-14T12:00:00+00:00"
   },
   {
