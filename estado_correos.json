@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T06:29:32+00:00",
+ "actualizado": "2026-12-15T03:44:37+00:00",
  "centros": {
   "ALMERÍA": {
    "nivel": 0,
@@ -342,7 +342,7 @@
    "firma": []
   },
   "PORTUGAL. GOUVEIA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "PORTUGAL. LEIRIA": {
@@ -350,7 +350,7 @@
    "firma": []
   },
   "PORTUGAL. MAIA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "PORTUGAL. MONTEMOR-O-NOVO": {
@@ -358,7 +358,7 @@
    "firma": []
   },
   "PORTUGAL. SANTA MARIA DA FEIRA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "PORTUGAL. SEIXAL": {
@@ -382,7 +382,7 @@
    "firma": []
   },
   "PORTUGAL. CENTRO PRODUCCIÓN GOUVEIA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "PORTUGAL. CENTRO PRODUCCIÓN CORUCHE": {
