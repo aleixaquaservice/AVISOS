@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T03:44:37+00:00",
+ "actualizado": "2026-12-16T00:27:26+00:00",
  "centros": {
   "ALMERÍA": {
    "nivel": 0,
@@ -38,7 +38,7 @@
    "firma": []
   },
   "HUELVA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "JAÉN": {
@@ -302,7 +302,7 @@
    "firma": []
   },
   "PONTEVEDRA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "MADRID. ALCOBENDAS": {
@@ -354,7 +354,7 @@
    "firma": []
   },
   "PORTUGAL. MONTEMOR-O-NOVO": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "PORTUGAL. SANTA MARIA DA FEIRA": {
@@ -366,7 +366,7 @@
    "firma": []
   },
   "PORTUGAL. ALGARVE": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "LEÓN. CENTRO PRODUCCIÓN VIRGEN DEL CAMINO": {
@@ -374,7 +374,7 @@
    "firma": []
   },
   "HUESCA. CENTRO PRODUCCIÓN RIBAGORZA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "LAS PALMAS. CENTRO PRODUCCIÓN INGENIO": {
