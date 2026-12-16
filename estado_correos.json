@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T12:29:40+00:00",
+ "actualizado": "2026-12-16T21:47:23+00:00",
  "centros": {
   "ALMERÍA": {
    "nivel": 0,
@@ -146,11 +146,11 @@
    "firma": []
   },
   "BARCELONA. EL PAPIOL": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "BARCELONA. HOSPITALET": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "BARCELONA. MARTORELLES": {
@@ -158,15 +158,15 @@
    "firma": []
   },
   "BARCELONA. PALAFOLLS": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "BARCELONA. POBLE NOU": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "BARCELONA. SANT JOAN DESPÍ": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "BARCELONA. TERRASSA": {
@@ -174,7 +174,7 @@
    "firma": []
   },
   "BARCELONA. VILANOVA I LA GELTRÚ": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "GERONA": {
@@ -354,7 +354,7 @@
    "firma": []
   },
   "PORTUGAL. MONTEMOR-O-NOVO": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "PORTUGAL. SANTA MARIA DA FEIRA": {
@@ -366,7 +366,7 @@
    "firma": []
   },
   "PORTUGAL. ALGARVE": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "LEÓN. CENTRO PRODUCCIÓN VIRGEN DEL CAMINO": {
