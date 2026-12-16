@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T00:27:26+00:00",
+ "actualizado": "2026-12-16T12:29:40+00:00",
  "centros": {
   "ALMERÍA": {
    "nivel": 0,
@@ -18,7 +18,7 @@
    "firma": []
   },
   "CÁDIZ. CHICLANA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "CÁDIZ. JEREZ": {
@@ -294,11 +294,11 @@
    "firma": []
   },
   "A CORUÑA. BERGONDO": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "OURENSE": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "PONTEVEDRA": {
