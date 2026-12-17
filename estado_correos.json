@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T02:29:58+00:00",
+ "actualizado": "2026-12-17T09:58:25+00:00",
  "centros": {
   "ALMERÍA": {
    "nivel": 1,
@@ -18,7 +18,7 @@
    "firma": []
   },
   "CÁDIZ. CHICLANA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "CÁDIZ. JEREZ": {
@@ -58,11 +58,11 @@
    "firma": []
   },
   "SEVILLA. ALCALÁ DE GUADAÍRA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "SEVILLA. BOLLULLOS DE LA MITACIÓN": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "HUESCA": {
@@ -154,7 +154,7 @@
    "firma": []
   },
   "BARCELONA. MARTORELLES": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "BARCELONA. PALAFOLLS": {
@@ -170,7 +170,7 @@
    "firma": []
   },
   "BARCELONA. TERRASSA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "BARCELONA. VILANOVA I LA GELTRÚ": {
@@ -178,7 +178,7 @@
    "firma": []
   },
   "GERONA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "LÉRIDA": {
@@ -258,7 +258,7 @@
    "firma": []
   },
   "PALMA. MANACOR": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "PALMA. SA POBLA": {
@@ -266,11 +266,11 @@
    "firma": []
   },
   "PALMA. SON CASTELLÓ": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "PALMA. SON OMS": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "LAS PALMAS. TELDE": {
@@ -342,7 +342,7 @@
    "firma": []
   },
   "PORTUGAL. GOUVEIA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "PORTUGAL. LEIRIA": {
@@ -382,7 +382,7 @@
    "firma": []
   },
   "PORTUGAL. CENTRO PRODUCCIÓN GOUVEIA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "PORTUGAL. CENTRO PRODUCCIÓN CORUCHE": {
