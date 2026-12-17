@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T16:39:17+00:00",
+ "actualizado": "2026-12-17T21:16:44+00:00",
  "centros": {
   "ALMERÍA": {
    "nivel": 1,
@@ -146,39 +146,39 @@
    "firma": []
   },
   "BARCELONA. EL PAPIOL": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "BARCELONA. HOSPITALET": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "BARCELONA. MARTORELLES": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "BARCELONA. PALAFOLLS": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "BARCELONA. POBLE NOU": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "BARCELONA. SANT JOAN DESPÍ": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "BARCELONA. TERRASSA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "BARCELONA. VILANOVA I LA GELTRÚ": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "GERONA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "LÉRIDA": {
@@ -258,7 +258,7 @@
    "firma": []
   },
   "PALMA. MANACOR": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "PALMA. SA POBLA": {
@@ -266,11 +266,11 @@
    "firma": []
   },
   "PALMA. SON CASTELLÓ": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "PALMA. SON OMS": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "LAS PALMAS. TELDE": {
