@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-16T21:47:23+00:00",
+ "actualizado": "2026-12-17T02:29:58+00:00",
  "centros": {
   "ALMERÍA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "ALMERÍA. EL EJIDO": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "ALMERÍA. HUÉRCAL-OVERA": {
@@ -38,7 +38,7 @@
    "firma": []
   },
   "HUELVA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "JAÉN": {
@@ -58,11 +58,11 @@
    "firma": []
   },
   "SEVILLA. ALCALÁ DE GUADAÍRA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "SEVILLA. BOLLULLOS DE LA MITACIÓN": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "HUESCA": {
@@ -310,7 +310,7 @@
    "firma": []
   },
   "MADRID. COLLADO VILLALBA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "MADRID. COSLADA": {
