@@ -1,25 +1,25 @@
 {
- "actualizado": "2026-12-18T19:58:40+01:00",
+ "actualizado": "2026-12-18T23:50:58+01:00",
  "origen": "opendata",
  "fuentes": {
-  "Andalucía": "2026-12-18T18:58:40+00:00",
-  "Aragón": "2026-12-18T18:58:40+00:00",
-  "Asturias": "2026-12-18T18:58:40+00:00",
-  "Illes Balears": "2026-12-18T18:58:40+00:00",
-  "Canarias": "2026-12-18T18:58:40+00:00",
-  "Cantabria": "2026-12-18T18:58:40+00:00",
-  "Castilla y León": "2026-12-18T18:58:40+00:00",
-  "Castilla-La Mancha": "2026-12-18T18:58:40+00:00",
-  "Cataluña": "2026-12-18T18:58:40+00:00",
-  "Extremadura": "2026-12-18T18:58:40+00:00",
-  "Galicia": "2026-12-18T18:58:40+00:00",
-  "Comunidad de Madrid": "2026-12-18T18:58:40+00:00",
-  "Región de Murcia": "2026-12-18T18:58:40+00:00",
-  "Navarra": "2026-12-18T18:58:40+00:00",
-  "País Vasco": "2026-12-18T18:58:40+00:00",
-  "La Rioja": "2026-12-18T18:58:40+00:00",
-  "Comunitat Valenciana": "2026-12-18T18:58:40+00:00",
-  "Portugal": "2026-12-18T18:58:40+00:00"
+  "Andalucía": "2026-12-18T22:50:58+00:00",
+  "Aragón": "2026-12-18T22:50:58+00:00",
+  "Asturias": "2026-12-18T22:50:58+00:00",
+  "Illes Balears": "2026-12-18T22:50:58+00:00",
+  "Canarias": "2026-12-18T22:50:58+00:00",
+  "Cantabria": "2026-12-18T22:50:58+00:00",
+  "Castilla y León": "2026-12-18T22:50:58+00:00",
+  "Castilla-La Mancha": "2026-12-18T22:50:58+00:00",
+  "Cataluña": "2026-12-18T22:50:58+00:00",
+  "Extremadura": "2026-12-18T22:50:58+00:00",
+  "Galicia": "2026-12-18T22:50:58+00:00",
+  "Comunidad de Madrid": "2026-12-18T22:50:58+00:00",
+  "Región de Murcia": "2026-12-18T22:50:58+00:00",
+  "Navarra": "2026-12-18T22:50:58+00:00",
+  "País Vasco": "2026-12-18T22:50:58+00:00",
+  "La Rioja": "2026-12-18T22:50:58+00:00",
+  "Comunitat Valenciana": "2026-12-18T22:50:58+00:00",
+  "Portugal": "2026-12-18T22:50:58+00:00"
  },
  "zonas": {
   "711501C": {
@@ -34091,15 +34091,6 @@
    "fin": "2026-12-18T23:59:59+01:00"
   },
   {
-   "region": "Illes Balears",
-   "zona": "Costa - Sierra Tramontana",
-   "codigo": "645401C",
-   "fenomeno": "Costeros",
-   "nivel": "amarillo",
-   "inicio": "2026-12-18T06:00:00+01:00",
-   "fin": "2026-12-18T19:59:59+01:00"
-  },
-  {
    "region": "País Vasco",
    "zona": "Costa - Bizkaia litoral",
    "codigo": "754801C",
@@ -34208,51 +34199,6 @@
    "fin": "2026-12-18T23:59:59+01:00"
   },
   {
-   "region": "Portugal",
-   "zona": "Aveiro",
-   "codigo": "AVR",
-   "fenomeno": "Costeros",
-   "nivel": "amarillo",
-   "inicio": "2026-12-18T12:30:00+00:00",
-   "fin": "2026-12-19T09:00:00+00:00"
-  },
-  {
-   "region": "Portugal",
-   "zona": "Leiria",
-   "codigo": "LRA",
-   "fenomeno": "Costeros",
-   "nivel": "amarillo",
-   "inicio": "2026-12-18T12:30:00+00:00",
-   "fin": "2026-12-19T12:00:00+00:00"
-  },
-  {
-   "region": "Portugal",
-   "zona": "Lisboa",
-   "codigo": "LSB",
-   "fenomeno": "Costeros",
-   "nivel": "amarillo",
-   "inicio": "2026-12-18T12:30:00+00:00",
-   "fin": "2026-12-19T12:00:00+00:00"
-  },
-  {
-   "region": "Portugal",
-   "zona": "Porto",
-   "codigo": "PTO",
-   "fenomeno": "Costeros",
-   "nivel": "amarillo",
-   "inicio": "2026-12-18T12:30:00+00:00",
-   "fin": "2026-12-19T09:00:00+00:00"
-  },
-  {
-   "region": "Illes Balears",
-   "zona": "Costa - Ibiza y Formentera",
-   "codigo": "645301C",
-   "fenomeno": "Costeros",
-   "nivel": "amarillo",
-   "inicio": "2026-12-18T14:00:00+01:00",
-   "fin": "2026-12-18T21:59:59+01:00"
-  },
-  {
    "region": "Illes Balears",
    "zona": "Costa - Menorca",
    "codigo": "645501C",
@@ -34317,12 +34263,48 @@
   },
   {
    "region": "Portugal",
+   "zona": "Aveiro",
+   "codigo": "AVR",
+   "fenomeno": "Costeros",
+   "nivel": "amarillo",
+   "inicio": "2026-12-18T19:23:00+00:00",
+   "fin": "2026-12-19T09:00:00+00:00"
+  },
+  {
+   "region": "Portugal",
    "zona": "Faro",
    "codigo": "FAR",
    "fenomeno": "Costeros",
    "nivel": "amarillo",
-   "inicio": "2026-12-18T18:00:00+00:00",
+   "inicio": "2026-12-18T19:23:00+00:00",
    "fin": "2026-12-19T18:00:00+00:00"
+  },
+  {
+   "region": "Portugal",
+   "zona": "Leiria",
+   "codigo": "LRA",
+   "fenomeno": "Costeros",
+   "nivel": "amarillo",
+   "inicio": "2026-12-18T19:23:00+00:00",
+   "fin": "2026-12-19T12:00:00+00:00"
+  },
+  {
+   "region": "Portugal",
+   "zona": "Lisboa",
+   "codigo": "LSB",
+   "fenomeno": "Costeros",
+   "nivel": "amarillo",
+   "inicio": "2026-12-18T19:23:00+00:00",
+   "fin": "2026-12-19T12:00:00+00:00"
+  },
+  {
+   "region": "Portugal",
+   "zona": "Porto",
+   "codigo": "PTO",
+   "fenomeno": "Costeros",
+   "nivel": "amarillo",
+   "inicio": "2026-12-18T19:23:00+00:00",
+   "fin": "2026-12-19T09:00:00+00:00"
   },
   {
    "region": "Portugal",
@@ -34330,7 +34312,7 @@
    "codigo": "STB",
    "fenomeno": "Costeros",
    "nivel": "amarillo",
-   "inicio": "2026-12-18T18:00:00+00:00",
+   "inicio": "2026-12-18T19:23:00+00:00",
    "fin": "2026-12-19T18:00:00+00:00"
   },
   {
@@ -36887,7 +36869,7 @@
    "fenomeno": "Costeros",
    "nivel": "amarillo",
    "inicio": "2026-12-21T00:00:00+00:00",
-   "fin": "2026-12-21T06:00:00+00:00"
+   "fin": "2026-12-21T09:00:00+00:00"
   },
   {
    "region": "Portugal",
@@ -36896,7 +36878,7 @@
    "fenomeno": "Costeros",
    "nivel": "amarillo",
    "inicio": "2026-12-21T00:00:00+00:00",
-   "fin": "2026-12-21T06:00:00+00:00"
+   "fin": "2026-12-21T09:00:00+00:00"
   },
   {
    "region": "Portugal",
@@ -36905,7 +36887,7 @@
    "fenomeno": "Costeros",
    "nivel": "amarillo",
    "inicio": "2026-12-21T00:00:00+00:00",
-   "fin": "2026-12-21T06:00:00+00:00"
+   "fin": "2026-12-21T12:00:00+00:00"
   },
   {
    "region": "Portugal",
@@ -36914,7 +36896,7 @@
    "fenomeno": "Costeros",
    "nivel": "amarillo",
    "inicio": "2026-12-21T00:00:00+00:00",
-   "fin": "2026-12-21T06:00:00+00:00"
+   "fin": "2026-12-21T12:00:00+00:00"
   },
   {
    "region": "Portugal",
@@ -36923,7 +36905,7 @@
    "fenomeno": "Costeros",
    "nivel": "amarillo",
    "inicio": "2026-12-21T00:00:00+00:00",
-   "fin": "2026-12-21T06:00:00+00:00"
+   "fin": "2026-12-21T09:00:00+00:00"
   },
   {
    "region": "Portugal",
@@ -36932,7 +36914,7 @@
    "fenomeno": "Costeros",
    "nivel": "amarillo",
    "inicio": "2026-12-21T00:00:00+00:00",
-   "fin": "2026-12-21T06:00:00+00:00"
+   "fin": "2026-12-21T12:00:00+00:00"
   }
  ]
 }
