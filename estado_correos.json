@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T13:58:01+00:00",
+ "actualizado": "2026-12-18T18:58:55+00:00",
  "centros": {
   "ALMERÍA": {
    "nivel": 1,
@@ -53,15 +53,15 @@
    "firma": []
   },
   "MÁLAGA. CAMPANILLAS": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "MÁLAGA. CENTRO": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "MÁLAGA. MARBELLA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "SEVILLA. ALCALÁ DE GUADAÍRA": {
@@ -388,7 +388,7 @@
    "firma": []
   },
   "HUESCA. CENTRO PRODUCCIÓN RIBAGORZA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "LAS PALMAS. CENTRO PRODUCCIÓN INGENIO": {
