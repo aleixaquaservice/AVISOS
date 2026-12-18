@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T00:48:28+00:00",
+ "actualizado": "2026-12-18T06:41:32+00:00",
  "centros": {
   "ALMERÍA": {
    "nivel": 1,
@@ -345,15 +345,15 @@
    "firma": []
   },
   "PORTUGAL. FAMÕES": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "PORTUGAL. GOUVEIA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "PORTUGAL. LEIRIA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "PORTUGAL. MAIA": {
@@ -369,7 +369,7 @@
    "firma": []
   },
   "PORTUGAL. SEIXAL": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "PORTUGAL. ALGARVE": {
@@ -389,7 +389,7 @@
    "firma": []
   },
   "PORTUGAL. CENTRO PRODUCCIÓN GOUVEIA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "PORTUGAL. CENTRO PRODUCCIÓN CORUCHE": {
