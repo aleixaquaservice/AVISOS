@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T21:16:44+00:00",
+ "actualizado": "2026-12-18T00:48:28+00:00",
  "centros": {
   "ALMERÍA": {
    "nivel": 1,
@@ -10,8 +10,15 @@
    "firma": []
   },
   "ALMERÍA. HUÉRCAL-OVERA": {
-   "nivel": 1,
-   "firma": []
+   "nivel": 2,
+   "firma": [
+    [
+     "Vientos",
+     "naranja",
+     "2026-12-19T12:00:00+01:00",
+     "2026-12-19T19:59:59+01:00"
+    ]
+   ]
   },
   "CÁDIZ. ALGECIRAS": {
    "nivel": 0,
@@ -34,7 +41,7 @@
    "firma": []
   },
   "GRANADA. CENTRO PRODUCCIÓN COGOLLOS DE GUADIX": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "HUELVA": {
@@ -42,7 +49,7 @@
    "firma": []
   },
   "JAÉN": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "MÁLAGA. CAMPANILLAS": {
@@ -90,47 +97,47 @@
    "firma": []
   },
   "ALBACETE": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "CIUDAD REAL": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "CIUDAD REAL. MANZANARES": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "CUENCA. TARANCÓN": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "GUADALAJARA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "TOLEDO": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "TOLEDO. TALAVERA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "TOLEDO. TORRIJOS": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "TOLEDO. VILLACAÑAS": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "ÁVILA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "BURGOS": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "LEÓN. SAN MIGUEL DEL CAMINO": {
@@ -138,11 +145,11 @@
    "firma": []
   },
   "SALAMANCA. VILLARES DE LA REINA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "VALLADOLID": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "BARCELONA. EL PAPIOL": {
@@ -226,7 +233,7 @@
    "firma": []
   },
   "VALENCIA. CENTRO PRODUCCIÓN CAMPORROBLES": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "VALENCIA. CATARROJA": {
@@ -298,7 +305,7 @@
    "firma": []
   },
   "OURENSE": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "PONTEVEDRA": {
@@ -306,7 +313,7 @@
    "firma": []
   },
   "MADRID. ALCOBENDAS": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "MADRID. COLLADO VILLALBA": {
@@ -314,11 +321,11 @@
    "firma": []
   },
   "MADRID. COSLADA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "MADRID. GETAFE": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "NAVARRA. PAMPLONA": {
