@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T06:41:32+00:00",
+ "actualizado": "2026-12-18T13:58:01+00:00",
  "centros": {
   "ALMERÍA": {
    "nivel": 1,
@@ -16,7 +16,7 @@
      "Vientos",
      "naranja",
      "2026-12-19T12:00:00+01:00",
-     "2026-12-19T19:59:59+01:00"
+     "2026-12-19T23:59:59+01:00"
     ]
    ]
   },
@@ -89,11 +89,11 @@
    "firma": []
   },
   "ASTURIAS. GIJÓN": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "CANTABRIA. HOZNAYO": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "ALBACETE": {
@@ -141,7 +141,7 @@
    "firma": []
   },
   "LEÓN. SAN MIGUEL DEL CAMINO": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "SALAMANCA. VILLARES DE LA REINA": {
@@ -265,19 +265,19 @@
    "firma": []
   },
   "PALMA. MANACOR": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "PALMA. SA POBLA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "PALMA. SON CASTELLÓ": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "PALMA. SON OMS": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "LAS PALMAS. TELDE": {
@@ -301,8 +301,15 @@
    "firma": []
   },
   "A CORUÑA. BERGONDO": {
-   "nivel": 1,
-   "firma": []
+   "nivel": 2,
+   "firma": [
+    [
+     "Vientos",
+     "naranja",
+     "2026-12-19T06:00:00+01:00",
+     "2026-12-19T23:59:59+01:00"
+    ]
+   ]
   },
   "OURENSE": {
    "nivel": 0,
@@ -333,7 +340,7 @@
    "firma": []
   },
   "LA RIOJA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "VIZCAYA. ZAMUDIO": {
@@ -377,7 +384,7 @@
    "firma": []
   },
   "LEÓN. CENTRO PRODUCCIÓN VIRGEN DEL CAMINO": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "HUESCA. CENTRO PRODUCCIÓN RIBAGORZA": {
