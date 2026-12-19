@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T02:16:03+00:00",
+ "actualizado": "2026-12-19T08:07:44+00:00",
  "centros": {
   "ALMERÍA": {
    "nivel": 1,
@@ -41,8 +41,15 @@
    "firma": []
   },
   "GRANADA. CENTRO PRODUCCIÓN COGOLLOS DE GUADIX": {
-   "nivel": 1,
-   "firma": []
+   "nivel": 2,
+   "firma": [
+    [
+     "Vientos",
+     "naranja",
+     "2026-12-19T12:00:00+01:00",
+     "2026-12-19T23:59:59+01:00"
+    ]
+   ]
   },
   "HUELVA": {
    "nivel": 0,
@@ -89,8 +96,15 @@
    "firma": []
   },
   "ASTURIAS. GIJÓN": {
-   "nivel": 1,
-   "firma": []
+   "nivel": 2,
+   "firma": [
+    [
+     "Vientos",
+     "naranja",
+     "2026-12-19T18:00:00+01:00",
+     "2026-12-19T23:59:59+01:00"
+    ]
+   ]
   },
   "CANTABRIA. HOZNAYO": {
    "nivel": 1,
@@ -313,7 +327,7 @@
     [
      "Vientos",
      "naranja",
-     "2026-12-19T06:00:00+01:00",
+     "2026-12-19T08:00:00+01:00",
      "2026-12-19T23:59:59+01:00"
     ]
    ]
