@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T22:51:10+00:00",
+ "actualizado": "2026-12-19T02:16:03+00:00",
  "centros": {
   "ALMERÍA": {
    "nivel": 1,
@@ -37,7 +37,7 @@
    "firma": []
   },
   "GRANADA. PELIGROS": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "GRANADA. CENTRO PRODUCCIÓN COGOLLOS DE GUADIX": {
@@ -77,15 +77,15 @@
    "firma": []
   },
   "ZARAGOZA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "ZARAGOZA. LA MUELA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "ZARAGOZA. UTEBO": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "ASTURIAS. GIJÓN": {
@@ -189,20 +189,27 @@
    "firma": []
   },
   "LÉRIDA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "TARRAGONA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "TARRAGONA. BELLVEI": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "TARRAGONA. ULLDECONA": {
-   "nivel": 0,
-   "firma": []
+   "nivel": 2,
+   "firma": [
+    [
+     "Vientos",
+     "naranja",
+     "2026-12-20T12:00:00+01:00",
+     "2026-12-20T23:59:59+01:00"
+    ]
+   ]
   },
   "ALICANTE": {
    "nivel": 0,
@@ -221,7 +228,7 @@
    "firma": []
   },
   "ALICANTE. VILLENA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "CASTELLÓN": {
@@ -344,8 +351,15 @@
    "firma": []
   },
   "VIZCAYA. ZAMUDIO": {
-   "nivel": 0,
-   "firma": []
+   "nivel": 2,
+   "firma": [
+    [
+     "Vientos",
+     "naranja",
+     "2026-12-20T00:00:00+01:00",
+     "2026-12-20T20:59:59+01:00"
+    ]
+   ]
   },
   "PORTUGAL. CORUCHE": {
    "nivel": 0,
@@ -388,8 +402,15 @@
    "firma": []
   },
   "HUESCA. CENTRO PRODUCCIÓN RIBAGORZA": {
-   "nivel": 0,
-   "firma": []
+   "nivel": 2,
+   "firma": [
+    [
+     "Nevadas",
+     "naranja",
+     "2026-12-20T00:00:00+01:00",
+     "2026-12-20T23:59:59+01:00"
+    ]
+   ]
   },
   "LAS PALMAS. CENTRO PRODUCCIÓN INGENIO": {
    "nivel": 0,
