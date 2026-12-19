@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T14:15:53+00:00",
+ "actualizado": "2026-12-19T18:35:23+00:00",
  "centros": {
   "ALMERÍA": {
    "nivel": 1,
@@ -158,7 +158,7 @@
    "firma": []
   },
   "BURGOS": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "LEÓN. SAN MIGUEL DEL CAMINO": {
@@ -170,7 +170,7 @@
    "firma": []
   },
   "VALLADOLID": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "BARCELONA. EL PAPIOL": {
