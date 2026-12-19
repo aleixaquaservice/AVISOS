@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T18:35:23+00:00",
+ "actualizado": "2026-12-19T22:14:27+00:00",
  "centros": {
   "ALMERÍA": {
    "nivel": 1,
@@ -122,39 +122,39 @@
    "firma": []
   },
   "CIUDAD REAL": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "CIUDAD REAL. MANZANARES": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "CUENCA. TARANCÓN": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "GUADALAJARA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "TOLEDO": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "TOLEDO. TALAVERA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "TOLEDO. TORRIJOS": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "TOLEDO. VILLACAÑAS": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "ÁVILA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "BURGOS": {
@@ -166,7 +166,7 @@
    "firma": []
   },
   "SALAMANCA. VILLARES DE LA REINA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "VALLADOLID": {
@@ -348,7 +348,7 @@
    "firma": []
   },
   "MADRID. ALCOBENDAS": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "MADRID. COLLADO VILLALBA": {
@@ -356,11 +356,11 @@
    "firma": []
   },
   "MADRID. COSLADA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "MADRID. GETAFE": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "NAVARRA. PAMPLONA": {
