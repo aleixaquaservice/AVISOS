@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T08:07:44+00:00",
+ "actualizado": "2026-12-19T14:15:53+00:00",
  "centros": {
   "ALMERÍA": {
    "nivel": 1,
@@ -102,13 +102,20 @@
      "Vientos",
      "naranja",
      "2026-12-19T18:00:00+01:00",
-     "2026-12-19T23:59:59+01:00"
+     "2026-12-20T05:59:59+01:00"
     ]
    ]
   },
   "CANTABRIA. HOZNAYO": {
-   "nivel": 1,
-   "firma": []
+   "nivel": 2,
+   "firma": [
+    [
+     "Vientos",
+     "naranja",
+     "2026-12-20T00:00:00+01:00",
+     "2026-12-20T11:59:59+01:00"
+    ]
+   ]
   },
   "ALBACETE": {
    "nivel": 1,
@@ -274,11 +281,11 @@
    "firma": []
   },
   "MURCIA. ESPINARDO": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "MURCIA. LIBRILLA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "MURCIA. SAN JAVIER": {
