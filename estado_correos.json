@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T18:31:19+00:00",
+ "actualizado": "2026-12-20T22:29:43+00:00",
  "centros": {
   "ALMERÍA": {
    "nivel": 1,
@@ -347,19 +347,12 @@
    "firma": []
   },
   "LA RIOJA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "VIZCAYA. ZAMUDIO": {
-   "nivel": 2,
-   "firma": [
-    [
-     "Vientos",
-     "naranja",
-     "2026-12-20T00:00:00+01:00",
-     "2026-12-20T20:59:59+01:00"
-    ]
-   ]
+   "nivel": 1,
+   "firma": []
   },
   "PORTUGAL. CORUCHE": {
    "nivel": 0,
