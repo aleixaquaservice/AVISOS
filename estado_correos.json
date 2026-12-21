@@ -1,17 +1,24 @@
 {
- "actualizado": "2026-12-21T09:08:07+00:00",
+ "actualizado": "2026-12-21T19:06:07+00:00",
  "centros": {
   "ALMERÍA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "ALMERÍA. EL EJIDO": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "ALMERÍA. HUÉRCAL-OVERA": {
-   "nivel": 1,
-   "firma": []
+   "nivel": 2,
+   "firma": [
+    [
+     "Vientos",
+     "naranja",
+     "2026-12-22T00:00:00+01:00",
+     "2026-12-22T11:59:59+01:00"
+    ]
+   ]
   },
   "CÁDIZ. ALGECIRAS": {
    "nivel": 0,
@@ -90,7 +97,7 @@
    "firma": []
   },
   "ALBACETE": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "CIUDAD REAL": {
@@ -126,7 +133,7 @@
    "firma": []
   },
   "ÁVILA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "BURGOS": {
@@ -218,11 +225,11 @@
    "firma": []
   },
   "CASTELLÓN": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "VALENCIA. ALZIRA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "VALENCIA. CENTRO PRODUCCIÓN CAMPORROBLES": {
@@ -230,31 +237,31 @@
    "firma": []
   },
   "VALENCIA. CATARROJA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "VALENCIA. EL PUIG": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "VALENCIA. PATERNA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "SERVICIOS CENTRALES": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "MURCIA. ESPINARDO": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "MURCIA. LIBRILLA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "MURCIA. SAN JAVIER": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "PALMA. MANACOR": {
