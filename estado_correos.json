@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-20T22:29:43+00:00",
+ "actualizado": "2026-12-21T02:14:06+00:00",
  "centros": {
   "ALMERÍA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "ALMERÍA. EL EJIDO": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "ALMERÍA. HUÉRCAL-OVERA": {
@@ -154,7 +154,7 @@
    "firma": []
   },
   "BARCELONA. MARTORELLES": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "BARCELONA. PALAFOLLS": {
@@ -170,7 +170,7 @@
    "firma": []
   },
   "BARCELONA. TERRASSA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "BARCELONA. VILANOVA I LA GELTRÚ": {
@@ -182,30 +182,16 @@
    "firma": []
   },
   "LÉRIDA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "TARRAGONA": {
-   "nivel": 2,
-   "firma": [
-    [
-     "Vientos",
-     "naranja",
-     "2026-12-20T14:00:00+01:00",
-     "2026-12-20T23:59:59+01:00"
-    ]
-   ]
+   "nivel": 0,
+   "firma": []
   },
   "TARRAGONA. BELLVEI": {
-   "nivel": 2,
-   "firma": [
-    [
-     "Vientos",
-     "naranja",
-     "2026-12-20T14:00:00+01:00",
-     "2026-12-20T23:59:59+01:00"
-    ]
-   ]
+   "nivel": 0,
+   "firma": []
   },
   "TARRAGONA. ULLDECONA": {
    "nivel": 2,
@@ -247,7 +233,7 @@
    "firma": []
   },
   "VALENCIA. CENTRO PRODUCCIÓN CAMPORROBLES": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "VALENCIA. CATARROJA": {
@@ -402,6 +388,12 @@
      "naranja",
      "2026-12-20T11:00:00+01:00",
      "2026-12-21T07:59:59+01:00"
+    ],
+    [
+     "Nevadas",
+     "naranja",
+     "2026-12-22T00:00:00+01:00",
+     "2026-12-22T23:59:59+01:00"
     ]
    ]
   },
