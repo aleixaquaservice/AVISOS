@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T16:58:16+00:00",
+ "actualizado": "2026-12-22T22:04:22+00:00",
  "centros": {
   "ALMERÍA": {
    "nivel": 1,
@@ -46,15 +46,15 @@
    "firma": []
   },
   "MÁLAGA. CAMPANILLAS": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "MÁLAGA. CENTRO": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "MÁLAGA. MARBELLA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "SEVILLA. ALCALÁ DE GUADAÍRA": {
@@ -66,19 +66,19 @@
    "firma": []
   },
   "HUESCA": {
-   "nivel": 0,
+   "nivel": 1,
    "firma": []
   },
   "ZARAGOZA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "ZARAGOZA. LA MUELA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "ZARAGOZA. UTEBO": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "ASTURIAS. GIJÓN": {
@@ -126,7 +126,7 @@
    "firma": []
   },
   "ÁVILA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "BURGOS": {
@@ -194,7 +194,7 @@
    "firma": []
   },
   "TARRAGONA. ULLDECONA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "ALICANTE": {
@@ -214,7 +214,7 @@
    "firma": []
   },
   "ALICANTE. VILLENA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "CASTELLÓN": {
@@ -310,7 +310,7 @@
    "firma": []
   },
   "MADRID. COLLADO VILLALBA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "MADRID. COSLADA": {
@@ -330,7 +330,7 @@
    "firma": []
   },
   "VIZCAYA. ZAMUDIO": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "PORTUGAL. CORUCHE": {
