@@ -1,16 +1,16 @@
 {
- "actualizado": "2026-12-23T02:34:21+00:00",
+ "actualizado": "2026-12-23T10:15:34+00:00",
  "centros": {
   "ALMERÍA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "ALMERÍA. EL EJIDO": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "ALMERÍA. HUÉRCAL-OVERA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "CÁDIZ. ALGECIRAS": {
@@ -66,7 +66,7 @@
    "firma": []
   },
   "HUESCA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "ZARAGOZA": {
@@ -246,15 +246,15 @@
    "firma": []
   },
   "MURCIA. ESPINARDO": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "MURCIA. LIBRILLA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "MURCIA. SAN JAVIER": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "PALMA. MANACOR": {
@@ -374,7 +374,7 @@
    "firma": []
   },
   "HUESCA. CENTRO PRODUCCIÓN RIBAGORZA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "LAS PALMAS. CENTRO PRODUCCIÓN INGENIO": {
