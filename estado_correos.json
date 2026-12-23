@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T22:04:22+00:00",
+ "actualizado": "2026-12-23T02:34:21+00:00",
  "centros": {
   "ALMERÍA": {
    "nivel": 1,
@@ -206,11 +206,11 @@
    "firma": []
   },
   "ALICANTE. PEDREGUER": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "ALICANTE. VILLAJOYOSA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "ALICANTE. VILLENA": {
@@ -218,11 +218,11 @@
    "firma": []
   },
   "CASTELLÓN": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "VALENCIA. ALZIRA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "VALENCIA. CENTRO PRODUCCIÓN CAMPORROBLES": {
@@ -230,19 +230,19 @@
    "firma": []
   },
   "VALENCIA. CATARROJA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "VALENCIA. EL PUIG": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "VALENCIA. PATERNA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "SERVICIOS CENTRALES": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "MURCIA. ESPINARDO": {
@@ -374,15 +374,8 @@
    "firma": []
   },
   "HUESCA. CENTRO PRODUCCIÓN RIBAGORZA": {
-   "nivel": 2,
-   "firma": [
-    [
-     "Nevadas",
-     "naranja",
-     "2026-12-22T00:00:00+01:00",
-     "2026-12-22T23:59:59+01:00"
-    ]
-   ]
+   "nivel": 1,
+   "firma": []
   },
   "LAS PALMAS. CENTRO PRODUCCIÓN INGENIO": {
    "nivel": 0,
