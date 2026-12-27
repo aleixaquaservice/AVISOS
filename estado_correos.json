@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T17:24:22+00:00",
+ "actualizado": "2026-12-27T22:23:31+00:00",
  "centros": {
   "ALMERÍA": {
    "nivel": 0,
@@ -70,15 +70,15 @@
    "firma": []
   },
   "ZARAGOZA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "ZARAGOZA. LA MUELA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "ZARAGOZA. UTEBO": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "ASTURIAS. GIJÓN": {
@@ -374,7 +374,7 @@
    "firma": []
   },
   "HUESCA. CENTRO PRODUCCIÓN RIBAGORZA": {
-   "nivel": 1,
+   "nivel": 0,
    "firma": []
   },
   "LAS PALMAS. CENTRO PRODUCCIÓN INGENIO": {
