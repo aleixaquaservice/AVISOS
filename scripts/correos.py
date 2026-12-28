@@ -24,6 +24,7 @@ Prueba: PRUEBA=true envía un ejemplo de alerta roja por técnico PRL a CORREO_P
         Si CORREO_PRUEBA vale "tecnicos", cada ejemplo (alerta roja) se envía a su técnico PRL real.
         Si vale "responsables", se envía una alerta naranja de ejemplo por técnico a los responsables reales (PRL en copia).
         Añadiendo ":nombre" (p. ej. "responsables:bryan") solo se prueba la zona de ese técnico.
+        Si vale "naranja:correo1,correo2", se envía un ejemplo de alerta naranja solo a esas direcciones.
 """
 import json, os, re, sys, smtplib, unicodedata, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
@@ -535,6 +536,10 @@ def prueba(centros, dest, ahora):
     a_tecnicos = modo == "tecnicos"        # alerta roja, cada ejemplo a su técnico PRL real
     a_responsables = modo == "responsables"  # alerta naranja, a los responsables reales con su PRL en copia
     real = a_tecnicos or a_responsables
+    a_lista = modo == "naranja"  # "naranja:correo1,correo2" -> un ejemplo de alerta naranja solo a esas direcciones
+    lista = [e.strip() for e in (filtro if a_lista else a_quien).split(",") if e.strip()]
+    if a_lista:
+        filtro = ""
     elegidos, vistos = [], set()
     for c in centros:
         d = buscar_dest(dest, c["nombre"])
@@ -551,12 +556,14 @@ def prueba(centros, dest, ahora):
                 grupo.append(c)
     if not elegidos:  # sin DESTINATARIOS: un único ejemplo
         elegidos = [([next(x for x in centros if x.get("pais", "ES") == "ES")], {"para": [], "prl": []})]
+    if a_lista:
+        elegidos = elegidos[:1]
     enviados = 0
     for i, (grupo, d) in enumerate(elegidos):
         c = grupo[0]
         en_pt = c.get("pais", "ES") == "PT"
         pt = en_pt and not "CENTRO PRODUCCI" in c["nombre"].upper()
-        tipo = "naranja" if a_responsables else "roja"
+        tipo = "naranja" if a_responsables or a_lista else "roja"
         rank, niv = (3, "rojo") if tipo == "roja" else (2, "naranja")
         fens = ["Lluvias", "Tormentas", "Vientos"]
         items = [(x, [{"fenomeno": fens[j % 3], "nivel": niv, "rank": rank,
@@ -579,7 +586,7 @@ def prueba(centros, dest, ahora):
             nota = ("<div style='background:#EEF3F8;border:1px dashed #22579B;padding:8px 12px;margin-bottom:12px;font-size:13px'>"
                     "<b>CORREO DE PRUEBA - no es un aviso real.</b><br>En un aviso real este correo iría a:<br>"
                     f"<b>Para:</b> {', '.join(para) or '—'}<br><b>CC:</b> {', '.join(cc) or '—'}</div>")
-            destino = [a_quien]
+            destino = lista
         via = enviar(destino, list(cc) if real else [], "[PRUEBA] " + asunto,
                      f"CORREO DE PRUEBA - no es un aviso real\nPara: {', '.join(para)}\nCC: {', '.join(cc)}\n\n" + texto,
                      html.replace("<body>", "<body>" + nota, 1))
