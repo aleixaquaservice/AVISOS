@@ -44,12 +44,74 @@ CALOR = {"temperaturas maximas", "temperatura maxima", "altas temperaturas", "ca
 # Medidas de alerta NARANJA por colectivo (las mismas que muestra el panel)
 MEDCOL = {
  "es": {
+  "todos": {
+   "t": "TODOS LOS PUESTOS",
+   "L": [
+    "Estar atentos a la AEMET y a los comunicados Aquasalud.",
+    "Los responsables estarán en contacto con sus colaboradores.",
+    "Informar de cualquier incidencia al responsable y llevar el móvil cargado y operativo.",
+    "Si hay que desplazarse: poder llegar a un sitio seguro en 25/30 minutos, revisar la ruta, priorizar autovías o autopistas, moderar la velocidad, aumentar la distancia de seguridad y evitar zonas inundables, barrancos, ríos, pantanos, túneles y pasos subterráneos."
+   ]
+  },
+  "rep": {
+   "t": "REPARTIDORES",
+   "L": [
+    "Extremar la precaución al subir y bajar del camión y al mover botellas sobre suelo mojado, sobre todo en rampas y escaleras.",
+    "Si el acceso a un cliente no es seguro, no entrar y avisar al responsable."
+   ]
+  },
+  "insta": {
+   "t": "INSTALADORES E INSTALADORES POU",
+   "L": [
+    "Extremar la precaución al bajar del vehículo y al trasladar el equipo hasta el cliente, por el riesgo de resbalones.",
+    "Secarse las manos y comprobar que el equipo no se ha mojado en el traslado antes de conectarlo."
+   ]
+  },
+  "comer": {
+   "t": "ÁREA COMERCIAL",
+   "L": [
+    "Priorizar las llamadas telefónicas.",
+    "Si es posible, visitar zonas sin aviso o en alerta amarilla. En zona naranja, extremar la precaución en los desplazamientos."
+   ]
+  },
+  "tienda": {
+   "t": "AQUASTORE",
+   "L": [
+    "Seguir las indicaciones de seguridad del centro comercial.",
+    "Evitar los aparcamientos subterráneos."
+   ]
+  },
+  "alma": {
+   "t": "ALMACENES",
+   "L": [
+    "Cargar y descargar en muelles cubiertos o en el interior siempre que sea posible.",
+    "Asegurar el material del exterior que pueda volar (palets, plásticos, lonas).",
+    "Señalizar las zonas mojadas e informar de goteras."
+   ]
+  },
+  "planta": {
+   "t": "CENTROS DE PRODUCCIÓN",
+   "L": [
+    "Evitar los trabajos en el exterior, como sacar residuos, mientras llueva con fuerza o haya tormenta.",
+    "Asegurar el material del exterior que se pueda soltar.",
+    "Señalizar las zonas mojadas y los pasos de carretillas, e informar de goteras.",
+    "No utilizar máquinas o equipos eléctricos que se hayan mojado."
+   ]
+  },
+  "ofi": {
+   "t": "OFICINAS, ADMINISTRACIÓN Y CALL CENTER",
+   "L": [
+    "Teletrabajo obligatorio para quienes su trabajo lo permita."
+   ]
+  },
+  "ext": {
+   "t": "EMPRESAS EXTERNAS",
+   "L": [
+    "Informarles de la alerta y de las medidas del centro."
+   ]
+  },
   "comun": {
    "t": "TODOS LOS COLECTIVOS",
-   "L": [
-        "Estar atentos a la AEMET y a los comunicados Aquasalud.",
-    "Los responsables estarán en contacto con sus colaboradores."
-   ],
    "C": [
     "Recordar las buenas prácticas frente al calor en la reunión diaria.",
     "Estar atentos a la AEMET y a los comunicados Aquasalud.",
@@ -58,15 +120,6 @@ MEDCOL = {
   },
   "inst": {
    "t": "INSTALADORES, INSTALADORES POU Y REPARTIDORES",
-   "L": [
-    "Poder llegar a un sitio seguro en 25/30 minutos.",
-    "No circular por zonas inundables, barrancos, cauces ni pasos subterráneos.",
-    "Reducir la velocidad y aumentar la distancia de seguridad. Con viento fuerte, cuidado con vehículos altos y puentes.",
-    "Asegurar la carga y no manipular botellas en rampas o zonas resbaladizas.",
-    "Priorizar las entregas urgentes y aplazar las instalaciones en exterior o en altura.",
-    "Instaladores POU: con tormenta, no hacer conexiones eléctricas ni de agua en exteriores o en zonas mojadas. Aplazar la instalación si el punto de trabajo no está seco y protegido.",
-    "Llevar el móvil cargado y estar localizable por el responsable."
-   ],
    "C": [
     "Repartos con más botellas por cliente a primera y última hora. Avisos de 1 o 2 botellas en las horas centrales.",
     "Hidratación frecuente con agua fresca (botella térmica y nevera del vehículo).",
@@ -76,11 +129,6 @@ MEDCOL = {
   },
   "com": {
    "t": "ÁREA COMERCIAL",
-   "L": [
-    "Priorizar las visitas telefónicas o en remoto y aplazar las presenciales que no sean imprescindibles.",
-    "Si hay que desplazarse: evitar zonas inundables y pasos subterráneos, y reducir la velocidad.",
-    "Informar al responsable de la ruta prevista."
-   ],
    "C": [
     "Concentrar las visitas a primera hora de la mañana o a última de la tarde.",
     "Hidratación frecuente y evitar largos desplazamientos a pie en las horas centrales."
@@ -88,13 +136,6 @@ MEDCOL = {
   },
   "aqua": {
    "t": "AQUASTORE",
-   "L": [
-    "Seguir en todo momento las indicaciones de seguridad y de la gerencia del centro comercial, que pueden decidir cerrar accesos o el propio centro.",
-    "Desplazamientos al trabajo: salir con tiempo, evitar zonas inundables y pasos subterráneos, y avisar al responsable si no se puede llegar con seguridad.",
-    "No usar los aparcamientos subterráneos del centro si hay riesgo de inundación; aparcar en superficie o en plantas altas.",
-    "Recepción de mercancía: coordinar con el centro y con logística; aplazar la descarga si el muelle o la zona de carga son exteriores y no son seguros.",
-    "Estar atentos a la evolución y a las indicaciones del responsable."
-   ],
    "C": [
     "Desplazamientos al trabajo: evitar caminar al sol en las horas centrales y llevar agua.",
     "Recepción de mercancía: si el muelle de carga es exterior, hacerla a primera o a última hora.",
@@ -104,12 +145,6 @@ MEDCOL = {
   },
   "prod": {
    "t": "CENTROS DE PRODUCCIÓN Y ALMACENEROS",
-   "L": [
-    "Revisar desagües, cubiertas y accesos. Señalizar zonas resbaladizas.",
-    "Asegurar o retirar el material exterior que pueda volar (palets, plásticos, lonas).",
-    "Precaución en la carga y descarga de camiones y en el uso de carretillas en exterior.",
-    "Coordinar con logística los posibles retrasos en entradas y salidas de mercancía."
-   ],
    "C": [
     "Ventilación o climatización en naves y almacenes.",
     "Agua fresca disponible y pausas en zonas frescas.",
@@ -192,7 +227,7 @@ MEDCOL = {
   }
  }
 }
-COLS = {"delegacion": ["comun", "inst", "com", "prod"], "planta": ["comun", "prod"], "aquastore": ["comun", "aqua"]}
+COLS = {"delegacion": ["todos", "rep", "insta", "comer", "alma", "ofi", "ext", "comun", "inst", "com", "prod"], "planta": ["todos", "planta", "alma", "ofi", "ext", "comun", "prod"], "aquastore": ["todos", "tienda", "ext", "comun", "aqua"]}
 ALM = {"es": "ALMACENEROS (mismas medidas que centros de producción)", "pt": "ARMAZENISTAS (mesmas medidas que os centros de produção)"}
 
 
@@ -422,7 +457,9 @@ def componer(tipo, items, pt, hora_pt=None):
             caja += "<ul style='margin:6px 0 0;padding-left:18px'>" + "".join(f"<li>{m}</li>" for m in medidas) + "</ul>"
         else:  # alerta naranja: medidas por colectivo
             for k in cols:
-                blk = MEDCOL[lang][k]
+                blk = MEDCOL[lang].get(k, {})
+                if tipo_g not in blk:
+                    continue
                 tit = ALM[lang] if (k == "prod" and tipos == ["delegacion"]) else blk["t"]
                 t += ["", "  " + tit] + ["  - " + m for m in blk[tipo_g]]
                 caja += (f"<div style='margin-top:10px;font-weight:bold;font-size:12px;letter-spacing:.04em;color:{color_estado}'>{tit}</div>"
