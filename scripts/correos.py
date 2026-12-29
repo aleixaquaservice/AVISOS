@@ -521,7 +521,20 @@ def enviar(para, cc, asunto, texto, html):
         host = os.environ.get("SMTP_HOST", "").strip() or (
             "smtp.gmail.com" if user.lower().endswith(("@gmail.com", "@googlemail.com")) else "smtp.office365.com")
         with smtplib.SMTP(host, int(os.environ.get("SMTP_PORT", "").strip() or "587"), timeout=30) as s:
-            s.starttls(); s.login(user, pwd.replace(" ", "")); s.send_message(msg)
+            s.starttls(); s.ehlo()
+            # Un solo método de acceso: con s.login() Gmail corta la conexión y se pierde el motivo del rechazo
+            s.user, s.password = user, "".join(pwd.split())
+            metodos = s.esmtp_features.get("auth", "").upper().split()
+            try:
+                if "LOGIN" in metodos:
+                    s.auth("LOGIN", s.auth_login)
+                else:
+                    s.auth("PLAIN", s.auth_plain)
+            except smtplib.SMTPAuthenticationError as e:
+                motivo = e.smtp_error.decode("utf-8", "replace") if isinstance(e.smtp_error, bytes) else str(e.smtp_error)
+                motivo = re.sub(r"\S*(?:https?://|@)\S*", "", motivo)  # el registro es público: sin enlaces ni correos
+                raise RuntimeError(f"{host} rechaza el acceso: {e.smtp_code} {' '.join(motivo.split())[:200]}") from None
+            s.send_message(msg)
         return "smtp"
     return None  # simulación
 
