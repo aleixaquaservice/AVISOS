@@ -25,6 +25,7 @@ Prueba: PRUEBA=true envía un ejemplo de alerta roja por técnico PRL a CORREO_P
         Si vale "responsables", se envía una alerta naranja de ejemplo por técnico a los responsables reales (PRL en copia).
         Añadiendo ":nombre" (p. ej. "responsables:bryan") solo se prueba la zona de ese técnico.
         Si vale "naranja:correo1,correo2", se envía un ejemplo de alerta naranja solo a esas direcciones.
+        Si vale "planta:correo1,correo2", igual, pero con un centro de producción de ejemplo.
 """
 import json, os, re, sys, smtplib, unicodedata, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
@@ -549,7 +550,9 @@ def prueba(centros, dest, ahora):
     a_tecnicos = modo == "tecnicos"        # alerta roja, cada ejemplo a su técnico PRL real
     a_responsables = modo == "responsables"  # alerta naranja, a los responsables reales con su PRL en copia
     real = a_tecnicos or a_responsables
-    a_lista = modo == "naranja"  # "naranja:correo1,correo2" -> un ejemplo de alerta naranja solo a esas direcciones
+    a_lista = modo in ("naranja", "planta")  # "naranja:correo1,correo2" -> un ejemplo de alerta naranja solo a esas direcciones
+    if modo == "planta":  # "planta:correo1,correo2" -> igual, con un centro de producción de ejemplo
+        centros = [c for c in centros if tipo_centro(c["nombre"]) == "planta"]
     lista = [e.strip() for e in (filtro if a_lista else a_quien).split(",") if e.strip()]
     if a_lista:
         filtro = ""
