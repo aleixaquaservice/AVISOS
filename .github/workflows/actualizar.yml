@@ -46,7 +46,13 @@ jobs:
           MS_CLIENT_SECRET: ${{ secrets.MS_CLIENT_SECRET }}
           CORREO_PRUEBA: ${{ secrets.CORREO_PRUEBA }}
           PRUEBA: ${{ github.event.inputs.prueba }}
-        run: python scripts/correos.py avisos.json index.html estado_correos.json
+          CORREOS_DESDE: "2027-01-13"  # antes de esta fecha no se envían correos reales (las pruebas sí)
+        run: |
+          if [[ "$PRUEBA" != "true" && "$(TZ=Europe/Madrid date +%F)" < "$CORREOS_DESDE" ]]; then
+            echo "Correos en pausa hasta el $CORREOS_DESDE"
+            exit 0
+          fi
+          python scripts/correos.py avisos.json index.html estado_correos.json
       - name: Guardar cambios
         if: ${{ github.event.inputs.prueba != 'true' }}
         run: |
