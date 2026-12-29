@@ -1,11 +1,9 @@
 """Envía correos cuando cambia la alerta NARANJA o ROJA de una delegación.
 
 Reglas (acordadas con PRL):
-  - Entra en NARANJA                      -> Para: responsables de la delegación · CC: su responsable PRL
-  - Sigue en NARANJA y cambian las horas  -> Para: responsables · CC: su PRL
-  - Entra en ROJA o cambian sus horas     -> Para: solo su responsable PRL
-  - Baja de ROJA a NARANJA                -> Para: responsables · CC: su PRL
-  - Baja de NARANJA a amarilla/verde      -> no se envía
+  - Todos los correos van SOLO al técnico o técnicos PRL del centro; los responsables no reciben nada.
+  - Se avisa al entrar en NARANJA o ROJA, si cambian las horas o el fenómeno, y al bajar de ROJA a NARANJA.
+  - Al bajar a amarilla o verde no se envía correo.
 Se vigilan los avisos de hoy y mañana (hora local) de lluvia, tormenta, viento, nieve y calor.
 
 Datos:
@@ -22,7 +20,7 @@ Envío (por orden de preferencia):
 
 Prueba: PRUEBA=true envía un ejemplo de alerta roja por técnico PRL a CORREO_PRUEBA y no toca el estado.
         Si CORREO_PRUEBA vale "tecnicos", cada ejemplo (alerta roja) se envía a su técnico PRL real.
-        Si vale "responsables", se envía una alerta naranja de ejemplo por técnico a los responsables reales (PRL en copia).
+        Si vale "responsables", se envía una alerta naranja de ejemplo a cada técnico PRL real.
         Añadiendo ":nombre" (p. ej. "responsables:bryan") solo se prueba la zona de ese técnico.
         Si vale "naranja:correo1,correo2", se envía un ejemplo de alerta naranja solo a esas direcciones.
         Si vale "planta:correo1,correo2", igual, pero con un centro de producción de ejemplo.
@@ -593,10 +591,7 @@ def prueba(centros, dest, ahora):
                        "inicio": (ahora + timedelta(hours=2 + j)).isoformat(),
                        "fin": (ahora + timedelta(hours=8 + j)).isoformat()}]) for j, x in enumerate(grupo)]
         asunto, texto, html = componer(tipo, items, pt, en_pt)
-        if tipo == "roja":
-            para, cc = d["prl"], []
-        else:
-            para = d["para"] or d["prl"]; cc = [e for e in d["prl"] if e not in para]
+        para, cc = d["prl"], []  # solo técnicos PRL, en naranja y en roja
         if real:
             if not para:
                 continue
@@ -619,7 +614,7 @@ def prueba(centros, dest, ahora):
         enviados += 1
     log(f"Prueba: {enviados} correo(s) de ejemplo enviados " +
         ("a cada técnico PRL (alerta roja)" if a_tecnicos else
-         "a los responsables con su PRL en copia (alerta naranja)" if a_responsables else "a CORREO_PRUEBA"))
+         "a cada técnico PRL (alerta naranja)" if a_responsables else "a CORREO_PRUEBA"))
 
 
 # ---------------------------------------------------------------- principal
@@ -669,11 +664,7 @@ def main(avisos_path="avisos.json", index_path="index.html", estado_path="estado
         if not d:
             log(f"AVISO: {c['nombre']} -> {tipo}, pero no tiene destinatarios en DESTINATARIOS")
             continue
-        if tipo in ("roja", "cambio_roja"):
-            para, cc = d["prl"], []
-        else:
-            para = d["para"] or d["prl"]
-            cc = [e for e in d["prl"] if e not in para]
+        para, cc = d["prl"], []  # solo técnicos PRL, en naranja y en roja
         if not para:
             log(f"AVISO: {c['nombre']} -> {tipo}, sin direcciones válidas")
             continue
