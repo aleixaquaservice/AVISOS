@@ -26,6 +26,8 @@ Prueba: PRUEBA=true envía un ejemplo de alerta roja por técnico PRL a CORREO_P
         Añadiendo ":nombre" (p. ej. "responsables:bryan") solo se prueba la zona de ese técnico.
         Si vale "naranja:correo1,correo2", se envía un ejemplo de alerta naranja solo a esas direcciones.
         Si vale "planta:correo1,correo2", igual, pero con un centro de producción de ejemplo.
+        "roja:correo" y "planta-roja:correo" hacen lo mismo con una alerta roja.
+        Si vale "cuatro:correo1,correo2", se envían los cuatro ejemplos: naranja y roja, de delegación y de producción.
 """
 import json, os, re, sys, smtplib, unicodedata, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
@@ -33,7 +35,7 @@ from email.message import EmailMessage
 from email.utils import formataddr
 from zoneinfo import ZoneInfo
 
-WEB = "https://aleixaquaservice.github.io/AVISOS/"
+WEB = "https://bryanramos0112.github.io/AVISOS/"
 NOMBRE_REMITENTE = "No responder · Avisos meteorológicos"
 RANK = {"amarillo": 1, "naranja": 2, "rojo": 3}
 CUENTAN = {"lluvias", "tormentas", "vientos", "nevadas", "nieve", "lluvia", "viento", "tormenta", "nevada",
@@ -547,11 +549,16 @@ def prueba(centros, dest, ahora):
     a_quien = (os.environ.get("CORREO_PRUEBA") or os.environ.get("MAIL_FROM") or os.environ.get("SMTP_USER") or "").strip()
     modo, _, filtro = a_quien.lower().partition(":")  # p. ej. "responsables:bryan" -> solo la zona de Bryan
     filtro = filtro.strip()
+    if modo == "cuatro":  # los cuatro ejemplos, solo a esas direcciones
+        for m in ("naranja", "roja", "planta", "planta-roja"):
+            os.environ["CORREO_PRUEBA"] = f"{m}:{filtro}"
+            prueba(centros, dest, ahora)
+        return
     a_tecnicos = modo == "tecnicos"        # alerta roja, cada ejemplo a su técnico PRL real
     a_responsables = modo == "responsables"  # alerta naranja, a los responsables reales con su PRL en copia
     real = a_tecnicos or a_responsables
-    a_lista = modo in ("naranja", "planta")  # "naranja:correo1,correo2" -> un ejemplo de alerta naranja solo a esas direcciones
-    if modo == "planta":  # "planta:correo1,correo2" -> igual, con un centro de producción de ejemplo
+    a_lista = modo in ("naranja", "roja", "planta", "planta-roja")  # "naranja:correo1,correo2" -> un ejemplo de alerta naranja solo a esas direcciones
+    if modo in ("planta", "planta-roja"):  # "planta:correo1,correo2" -> igual, con un centro de producción de ejemplo
         centros = [c for c in centros if tipo_centro(c["nombre"]) == "planta"]
     lista = [e.strip() for e in (filtro if a_lista else a_quien).split(",") if e.strip()]
     if a_lista:
@@ -579,7 +586,7 @@ def prueba(centros, dest, ahora):
         c = grupo[0]
         en_pt = c.get("pais", "ES") == "PT"
         pt = en_pt and not "CENTRO PRODUCCI" in c["nombre"].upper()
-        tipo = "naranja" if a_responsables or a_lista else "roja"
+        tipo = "naranja" if a_responsables or modo in ("naranja", "planta") else "roja"
         rank, niv = (3, "rojo") if tipo == "roja" else (2, "naranja")
         fens = ["Lluvias", "Tormentas", "Vientos"]
         items = [(x, [{"fenomeno": fens[j % 3], "nivel": niv, "rank": rank,
