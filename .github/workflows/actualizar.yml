@@ -2,7 +2,7 @@ name: Actualizar avisos AEMET
 
 on:
   schedule:
-    - cron: "17 * * * *"
+    - cron: "7,37 * * * *"
   workflow_dispatch:
     inputs:
       prueba:
@@ -13,11 +13,18 @@ on:
 permissions:
   contents: write
 
+# Nunca dos revisiones a la vez: la segunda espera a que termine la primera
+concurrency:
+  group: avisos
+  cancel-in-progress: false
+
 jobs:
   actualizar:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}  # siempre el estado más reciente, aunque haya esperado
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
