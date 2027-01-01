@@ -1,46 +1,28 @@
 {
- "actualizado": "2026-12-31T23:50:12+01:00",
+ "actualizado": "2027-01-01T04:45:02+01:00",
  "origen": "rss",
  "fuentes": {
-  "Andalucía": "2026-12-31T18:00:13+00:00",
-  "Aragón": "2026-12-31T18:00:13+00:00",
-  "Asturias": "2026-12-31T18:00:13+00:00",
-  "Illes Balears": "2026-12-31T18:00:13+00:00",
-  "Canarias": "2026-12-31T10:25:52+00:00",
-  "Cantabria": "2026-12-31T18:00:13+00:00",
-  "Castilla y León": "2026-12-31T18:00:13+00:00",
-  "Castilla-La Mancha": "2026-12-31T18:00:13+00:00",
-  "Cataluña": "2026-12-31T18:00:13+00:00",
-  "Extremadura": "2026-12-30T22:50:01+00:00",
-  "Galicia": "2026-12-31T10:32:20+00:00",
-  "Comunidad de Madrid": "2026-12-31T10:25:52+00:00",
-  "Región de Murcia": "2026-12-31T10:25:52+00:00",
-  "Navarra": "2026-12-30T22:50:01+00:00",
-  "País Vasco": "2026-12-31T10:25:52+00:00",
-  "La Rioja": "2026-12-31T10:25:52+00:00",
-  "Comunitat Valenciana": "2026-12-31T18:02:52+00:00",
-  "Portugal": "2026-12-31T22:50:12+00:00"
+  "Andalucía": "2026-12-31T22:50:01+00:00",
+  "Aragón": "2026-12-31T22:50:01+00:00",
+  "Asturias": "2026-12-31T22:50:01+00:00",
+  "Illes Balears": "2026-12-31T22:50:01+00:00",
+  "Canarias": "2026-12-31T22:50:01+00:00",
+  "Cantabria": "2026-12-31T22:50:01+00:00",
+  "Castilla y León": "2026-12-31T22:50:01+00:00",
+  "Castilla-La Mancha": "2026-12-31T22:50:01+00:00",
+  "Cataluña": "2026-12-31T22:50:01+00:00",
+  "Extremadura": "2026-12-31T22:50:01+00:00",
+  "Galicia": "2026-12-31T22:50:01+00:00",
+  "Comunidad de Madrid": "2026-12-31T22:50:01+00:00",
+  "Región de Murcia": "2026-12-31T22:50:01+00:00",
+  "Navarra": "2026-12-31T22:50:01+00:00",
+  "País Vasco": "2026-12-31T22:50:01+00:00",
+  "La Rioja": "2026-12-31T22:50:01+00:00",
+  "Comunitat Valenciana": "2026-12-31T22:50:01+00:00",
+  "Portugal": "2027-01-01T03:45:02+00:00"
  },
  "zonas": {},
  "avisos": [
-  {
-   "region": "Navarra",
-   "zona": "Pirineo navarro",
-   "codigo": "",
-   "fenomeno": "Nevadas",
-   "nivel": "amarillo",
-   "inicio": "2026-12-31T06:00:00+01:00",
-   "fin": "2026-12-31T23:59:00+01:00"
-  },
-  {
-   "region": "Galicia",
-   "zona": "A Mariña",
-   "codigo": "",
-   "fenomeno": "Costeros",
-   "nivel": "naranja",
-   "inicio": "2026-12-31T11:00:00+01:00",
-   "fin": "2027-01-01T23:59:00+01:00"
-  },
   {
    "region": "País Vasco",
    "zona": "Bizkaia litoral",
@@ -70,48 +52,12 @@
   },
   {
    "region": "Galicia",
-   "zona": "Miño de Pontevedra",
+   "zona": "A Mariña",
    "codigo": "",
    "fenomeno": "Costeros",
    "nivel": "naranja",
-   "inicio": "2026-12-31T11:00:00+01:00",
-   "fin": "2027-01-01T04:59:00+01:00"
-  },
-  {
-   "region": "Galicia",
-   "zona": "Noroeste de A Coruña",
-   "codigo": "",
-   "fenomeno": "Costeros",
-   "nivel": "naranja",
-   "inicio": "2026-12-31T11:00:00+01:00",
+   "inicio": "2026-12-31T18:00:00+01:00",
    "fin": "2027-01-01T23:59:00+01:00"
-  },
-  {
-   "region": "Galicia",
-   "zona": "Oeste de A Coruña",
-   "codigo": "",
-   "fenomeno": "Costeros",
-   "nivel": "naranja",
-   "inicio": "2026-12-31T11:00:00+01:00",
-   "fin": "2027-01-01T23:59:00+01:00"
-  },
-  {
-   "region": "Galicia",
-   "zona": "Rias Baixas",
-   "codigo": "",
-   "fenomeno": "Costeros",
-   "nivel": "naranja",
-   "inicio": "2026-12-31T11:00:00+01:00",
-   "fin": "2027-01-01T04:59:00+01:00"
-  },
-  {
-   "region": "Galicia",
-   "zona": "Suroeste de A Coruña",
-   "codigo": "",
-   "fenomeno": "Costeros",
-   "nivel": "naranja",
-   "inicio": "2026-12-31T11:00:00+01:00",
-   "fin": "2027-01-01T08:59:00+01:00"
   },
   {
    "region": "Cataluña",
@@ -150,6 +96,33 @@
    "fin": "2027-01-01T05:59:00+01:00"
   },
   {
+   "region": "Galicia",
+   "zona": "Miño de Pontevedra",
+   "codigo": "",
+   "fenomeno": "Costeros",
+   "nivel": "naranja",
+   "inicio": "2026-12-31T18:00:00+01:00",
+   "fin": "2027-01-01T04:59:00+01:00"
+  },
+  {
+   "region": "Galicia",
+   "zona": "Noroeste de A Coruña",
+   "codigo": "",
+   "fenomeno": "Costeros",
+   "nivel": "naranja",
+   "inicio": "2026-12-31T18:00:00+01:00",
+   "fin": "2027-01-01T23:59:00+01:00"
+  },
+  {
+   "region": "Galicia",
+   "zona": "Oeste de A Coruña",
+   "codigo": "",
+   "fenomeno": "Costeros",
+   "nivel": "naranja",
+   "inicio": "2026-12-31T18:00:00+01:00",
+   "fin": "2027-01-01T23:59:00+01:00"
+  },
+  {
    "region": "Aragón",
    "zona": "Pirineo oscense",
    "codigo": "",
@@ -159,6 +132,24 @@
    "fin": "2027-01-01T17:59:00+01:00"
   },
   {
+   "region": "Galicia",
+   "zona": "Rias Baixas",
+   "codigo": "",
+   "fenomeno": "Costeros",
+   "nivel": "naranja",
+   "inicio": "2026-12-31T18:00:00+01:00",
+   "fin": "2027-01-01T04:59:00+01:00"
+  },
+  {
+   "region": "Galicia",
+   "zona": "Suroeste de A Coruña",
+   "codigo": "",
+   "fenomeno": "Costeros",
+   "nivel": "naranja",
+   "inicio": "2026-12-31T18:00:00+01:00",
+   "fin": "2027-01-01T08:59:00+01:00"
+  },
+  {
    "region": "Cataluña",
    "zona": "Valle de Arán",
    "codigo": "",
@@ -166,51 +157,6 @@
    "nivel": "amarillo",
    "inicio": "2026-12-31T18:00:00+01:00",
    "fin": "2027-01-01T05:59:00+01:00"
-  },
-  {
-   "region": "Portugal",
-   "zona": "Aveiro",
-   "codigo": "AVR",
-   "fenomeno": "Costeros",
-   "nivel": "naranja",
-   "inicio": "2026-12-31T19:15:00+00:00",
-   "fin": "2027-01-01T06:00:00+00:00"
-  },
-  {
-   "region": "Portugal",
-   "zona": "Leiria",
-   "codigo": "LRA",
-   "fenomeno": "Costeros",
-   "nivel": "naranja",
-   "inicio": "2026-12-31T19:15:00+00:00",
-   "fin": "2027-01-01T09:00:00+00:00"
-  },
-  {
-   "region": "Portugal",
-   "zona": "Lisboa",
-   "codigo": "LSB",
-   "fenomeno": "Costeros",
-   "nivel": "naranja",
-   "inicio": "2026-12-31T19:15:00+00:00",
-   "fin": "2027-01-01T09:00:00+00:00"
-  },
-  {
-   "region": "Portugal",
-   "zona": "Porto",
-   "codigo": "PTO",
-   "fenomeno": "Costeros",
-   "nivel": "naranja",
-   "inicio": "2026-12-31T19:15:00+00:00",
-   "fin": "2027-01-01T06:00:00+00:00"
-  },
-  {
-   "region": "Portugal",
-   "zona": "Setúbal",
-   "codigo": "STB",
-   "fenomeno": "Costeros",
-   "nivel": "amarillo",
-   "inicio": "2026-12-31T19:15:00+00:00",
-   "fin": "2027-01-01T18:00:00+00:00"
   },
   {
    "region": "Andalucía",
@@ -229,6 +175,51 @@
    "nivel": "amarillo",
    "inicio": "2027-01-01T00:00:00+01:00",
    "fin": "2027-01-01T08:59:00+01:00"
+  },
+  {
+   "region": "Portugal",
+   "zona": "Aveiro",
+   "codigo": "AVR",
+   "fenomeno": "Costeros",
+   "nivel": "naranja",
+   "inicio": "2027-01-01T02:05:00+00:00",
+   "fin": "2027-01-01T06:00:00+00:00"
+  },
+  {
+   "region": "Portugal",
+   "zona": "Leiria",
+   "codigo": "LRA",
+   "fenomeno": "Costeros",
+   "nivel": "naranja",
+   "inicio": "2027-01-01T02:05:00+00:00",
+   "fin": "2027-01-01T09:00:00+00:00"
+  },
+  {
+   "region": "Portugal",
+   "zona": "Lisboa",
+   "codigo": "LSB",
+   "fenomeno": "Costeros",
+   "nivel": "naranja",
+   "inicio": "2027-01-01T02:05:00+00:00",
+   "fin": "2027-01-01T09:00:00+00:00"
+  },
+  {
+   "region": "Portugal",
+   "zona": "Porto",
+   "codigo": "PTO",
+   "fenomeno": "Costeros",
+   "nivel": "naranja",
+   "inicio": "2027-01-01T02:05:00+00:00",
+   "fin": "2027-01-01T06:00:00+00:00"
+  },
+  {
+   "region": "Portugal",
+   "zona": "Setúbal",
+   "codigo": "STB",
+   "fenomeno": "Costeros",
+   "nivel": "amarillo",
+   "inicio": "2027-01-01T02:05:00+00:00",
+   "fin": "2027-01-01T18:00:00+00:00"
   },
   {
    "region": "Galicia",
@@ -1669,6 +1660,159 @@
    "nivel": "amarillo",
    "inicio": "2027-01-02T20:00:00+01:00",
    "fin": "2027-01-02T23:59:00+01:00"
+  },
+  {
+   "region": "Castilla-La Mancha",
+   "zona": "Alcaraz y Segura",
+   "codigo": "",
+   "fenomeno": "Vientos",
+   "nivel": "amarillo",
+   "inicio": "2027-01-03T00:00:00+01:00",
+   "fin": "2027-01-03T05:59:00+01:00"
+  },
+  {
+   "region": "Cataluña",
+   "zona": "Ampurdán",
+   "codigo": "",
+   "fenomeno": "Costeros",
+   "nivel": "amarillo",
+   "inicio": "2027-01-03T00:00:00+01:00",
+   "fin": "2027-01-03T19:59:00+01:00"
+  },
+  {
+   "region": "Andalucía",
+   "zona": "Costa granadina",
+   "codigo": "",
+   "fenomeno": "Vientos",
+   "nivel": "amarillo",
+   "inicio": "2027-01-03T00:00:00+01:00",
+   "fin": "2027-01-03T08:59:00+01:00"
+  },
+  {
+   "region": "Andalucía",
+   "zona": "Costa granadina",
+   "codigo": "",
+   "fenomeno": "Costeros",
+   "nivel": "amarillo",
+   "inicio": "2027-01-03T00:00:00+01:00",
+   "fin": "2027-01-03T11:59:00+01:00"
+  },
+  {
+   "region": "Illes Balears",
+   "zona": "Ibiza y Formentera",
+   "codigo": "",
+   "fenomeno": "Costeros",
+   "nivel": "amarillo",
+   "inicio": "2027-01-03T00:00:00+01:00",
+   "fin": "2027-01-03T17:59:00+01:00"
+  },
+  {
+   "region": "Comunitat Valenciana",
+   "zona": "Interior norte de Castellón",
+   "codigo": "",
+   "fenomeno": "Vientos",
+   "nivel": "amarillo",
+   "inicio": "2027-01-03T00:00:00+01:00",
+   "fin": "2027-01-03T11:59:00+01:00"
+  },
+  {
+   "region": "Cataluña",
+   "zona": "Litoral sur de Girona",
+   "codigo": "",
+   "fenomeno": "Costeros",
+   "nivel": "amarillo",
+   "inicio": "2027-01-03T00:00:00+01:00",
+   "fin": "2027-01-03T08:59:00+01:00"
+  },
+  {
+   "region": "Cataluña",
+   "zona": "Litoral sur de Tarragona",
+   "codigo": "",
+   "fenomeno": "Costeros",
+   "nivel": "amarillo",
+   "inicio": "2027-01-03T00:00:00+01:00",
+   "fin": "2027-01-03T11:59:00+01:00"
+  },
+  {
+   "region": "Illes Balears",
+   "zona": "Menorca",
+   "codigo": "",
+   "fenomeno": "Costeros",
+   "nivel": "amarillo",
+   "inicio": "2027-01-03T00:00:00+01:00",
+   "fin": "2027-01-03T23:59:00+01:00"
+  },
+  {
+   "region": "Andalucía",
+   "zona": "Nacimiento y Campo de Tabernas",
+   "codigo": "",
+   "fenomeno": "Vientos",
+   "nivel": "amarillo",
+   "inicio": "2027-01-03T00:00:00+01:00",
+   "fin": "2027-01-03T08:59:00+01:00"
+  },
+  {
+   "region": "Andalucía",
+   "zona": "Nevada y Alpujarras",
+   "codigo": "",
+   "fenomeno": "Vientos",
+   "nivel": "amarillo",
+   "inicio": "2027-01-03T00:00:00+01:00",
+   "fin": "2027-01-03T08:59:00+01:00"
+  },
+  {
+   "region": "Región de Murcia",
+   "zona": "Noroeste de Murcia",
+   "codigo": "",
+   "fenomeno": "Vientos",
+   "nivel": "amarillo",
+   "inicio": "2027-01-03T00:00:00+01:00",
+   "fin": "2027-01-03T08:59:00+01:00"
+  },
+  {
+   "region": "Andalucía",
+   "zona": "Poniente y Almería Capital",
+   "codigo": "",
+   "fenomeno": "Costeros",
+   "nivel": "amarillo",
+   "inicio": "2027-01-03T00:00:00+01:00",
+   "fin": "2027-01-03T11:59:00+01:00"
+  },
+  {
+   "region": "Cataluña",
+   "zona": "Prelitoral sur de Tarragona",
+   "codigo": "",
+   "fenomeno": "Vientos",
+   "nivel": "amarillo",
+   "inicio": "2027-01-03T00:00:00+01:00",
+   "fin": "2027-01-03T11:59:00+01:00"
+  },
+  {
+   "region": "Illes Balears",
+   "zona": "Sierra Tramontana",
+   "codigo": "",
+   "fenomeno": "Costeros",
+   "nivel": "amarillo",
+   "inicio": "2027-01-03T00:00:00+01:00",
+   "fin": "2027-01-03T17:59:00+01:00"
+  },
+  {
+   "region": "Illes Balears",
+   "zona": "Sur de Mallorca",
+   "codigo": "",
+   "fenomeno": "Costeros",
+   "nivel": "amarillo",
+   "inicio": "2027-01-03T00:00:00+01:00",
+   "fin": "2027-01-03T17:59:00+01:00"
+  },
+  {
+   "region": "Andalucía",
+   "zona": "Valle del Almanzora y Los Vélez",
+   "codigo": "",
+   "fenomeno": "Vientos",
+   "nivel": "amarillo",
+   "inicio": "2027-01-03T00:00:00+01:00",
+   "fin": "2027-01-03T08:59:00+01:00"
   }
  ]
 }
